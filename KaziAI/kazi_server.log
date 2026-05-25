@@ -1,0 +1,273 @@
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\logging\__init__.py", line 1154, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 45: character maps to <undefined>
+Call stack:
+  File "C:\KaziAI\windows\kazi_server.py", line 334, in <module>
+    executor = CommandExecutor(config)
+  File "C:\KaziAI\windows\kazi_server.py", line 131, in __init__
+    self.ai = AIBrain(config)
+  File "C:\KaziAI\windows\modules\ai_brain.py", line 23, in __init__
+    self._init_client()
+  File "C:\KaziAI\windows\modules\ai_brain.py", line 30, in _init_client
+    logger.info(f"\u2705 Groq AI initialized � model: {self.model}")
+Message: '\u2705 Groq AI initialized � model: llama-3.3-70b-versatile'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\logging\__init__.py", line 1154, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4c1' in position 44: character maps to <undefined>
+Call stack:
+  File "C:\KaziAI\windows\kazi_server.py", line 334, in <module>
+    executor = CommandExecutor(config)
+  File "C:\KaziAI\windows\kazi_server.py", line 133, in __init__
+    self.files = FileHandler(config)
+  File "C:\KaziAI\windows\modules\file_handler.py", line 40, in __init__
+    logger.info("\U0001f4c1 File Handler initialized")
+Message: '\U0001f4c1 File Handler initialized'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\logging\__init__.py", line 1154, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-47: character maps to <undefined>
+Call stack:
+  File "C:\KaziAI\windows\kazi_server.py", line 334, in <module>
+    executor = CommandExecutor(config)
+  File "C:\KaziAI\windows\kazi_server.py", line 134, in __init__
+    self.system = SystemHandler(config)
+  File "C:\KaziAI\windows\modules\system_handler.py", line 97, in __init__
+    logger.info(
+Message: '\u2699\ufe0f System Handler � shutdown=False shell=True'
+Arguments: ()
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 514, in <module>
+    print(banner)
+    ~~~~~^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 2-58: character maps to <undefined>
+2026-05-25 15:52:11,130 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 15:52:11,130 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\logging\__init__.py", line 1154, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 45: character maps to <undefined>
+Call stack:
+  File "C:\KaziAI\windows\kazi_server.py", line 349, in <module>
+    executor = CommandExecutor(config)
+  File "C:\KaziAI\windows\kazi_server.py", line 131, in __init__
+    self.ai = AIBrain(config)
+  File "C:\KaziAI\windows\modules\ai_brain.py", line 23, in __init__
+    self._init_client()
+  File "C:\KaziAI\windows\modules\ai_brain.py", line 30, in _init_client
+    logger.info(f"\u2705 Groq AI initialized � model: {self.model}")
+Message: '\u2705 Groq AI initialized � model: llama-3.3-70b-versatile'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\logging\__init__.py", line 1154, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4c1' in position 44: character maps to <undefined>
+Call stack:
+  File "C:\KaziAI\windows\kazi_server.py", line 349, in <module>
+    executor = CommandExecutor(config)
+  File "C:\KaziAI\windows\kazi_server.py", line 133, in __init__
+    self.files = FileHandler(config)
+  File "C:\KaziAI\windows\modules\file_handler.py", line 40, in __init__
+    logger.info("\U0001f4c1 File Handler initialized")
+Message: '\U0001f4c1 File Handler initialized'
+Arguments: ()
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\logging\__init__.py", line 1154, in emit
+    stream.write(msg + self.terminator)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 46-47: character maps to <undefined>
+Call stack:
+  File "C:\KaziAI\windows\kazi_server.py", line 349, in <module>
+    executor = CommandExecutor(config)
+  File "C:\KaziAI\windows\kazi_server.py", line 134, in __init__
+    self.system = SystemHandler(config)
+  File "C:\KaziAI\windows\modules\system_handler.py", line 97, in __init__
+    logger.info(
+Message: '\u2699\ufe0f System Handler � shutdown=False shell=True'
+Arguments: ()
+OK! Groq rotator initialized with 4 key(s)
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 537, in <module>
+    print(banner)
+    ~~~~~^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 2-58: character maps to <undefined>
+2026-05-25 16:41:47,230 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 16:41:47,230 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+OK! Groq rotator initialized with 4 key(s)
+2026-05-25 16:41:47,610 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 16:41:47,610 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 16:41:47,610 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+
+╔═══════════════════════════════════════════════════════╗
+║           🤖  KAZI AI — دستیار هوشمند کازی           ║
+╠═══════════════════════════════════════════════════════╣
+║                                                       ║
+║  📡  Server IP  : 10.16.94.81                        ║
+║  🔌  Port       : 8765                               ║
+║  📱  Mobile App : http://10.16.94.81:8765/          ║
+║  🔑  Auth Token : kazi-secret-token-20...           ║
+║  🔄  n8n URL    : http://localhost:5678              ║
+║  🧠  AI Model   : llama-3.3-70b-versatile            ║
+║                                                       ║
+║  ✅  Open Mobile App URL in Android Chrome            ║
+║  ✅  Install as PWA (Add to Home Screen)              ║
+╚═══════════════════════════════════════════════════════╝
+
+2026-05-25 16:41:47,631 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 16:41:50,914 [INFO] KaziAI: 📱 Connected: client #2471435544336 | Total: 1
+2026-05-25 16:51:33,219 [INFO] KaziAI: 📱 Disconnected: client #2471435544336
+2026-05-25 16:55:49,597 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 16:55:49,598 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+OK! Groq rotator initialized with 4 key(s)
+2026-05-25 16:55:50,111 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 16:55:50,111 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 16:55:50,111 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+
+╔═══════════════════════════════════════════════════════╗
+║           🤖  KAZI AI — دستیار هوشمند کازی           ║
+╠═══════════════════════════════════════════════════════╣
+║                                                       ║
+║  📡  Server IP  : 10.16.94.81                        ║
+║  🔌  Port       : 8765                               ║
+║  📱  Mobile App : http://10.16.94.81:8765/          ║
+║  🔑  Auth Token : kazi-secret-token-20...           ║
+║  🔄  n8n URL    : http://localhost:5678              ║
+║  🧠  AI Model   : llama-3.3-70b-versatile            ║
+║                                                       ║
+║  ✅  Open Mobile App URL in Android Chrome            ║
+║  ✅  Install as PWA (Add to Home Screen)              ║
+╚═══════════════════════════════════════════════════════╝
+
+2026-05-25 16:55:50,165 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 16:55:52,803 [INFO] KaziAI: 📱 Connected: client #1399936018192 | Total: 1
+2026-05-25 16:55:53,196 [INFO] KaziAI: 📱 Connected: client #1399936552896 | Total: 2
+2026-05-25 16:56:09,474 [INFO] KaziAI: 📱 Disconnected: client #1399936552896
+2026-05-25 16:56:09,474 [INFO] KaziAI: 📱 Disconnected: client #1399936018192
+2026-05-25 17:02:49,615 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 17:02:49,615 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+OK! Groq rotator initialized with 4 key(s)
+2026-05-25 17:02:50,000 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 17:02:50,000 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 17:02:50,001 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+
+╔═══════════════════════════════════════════════════════╗
+║           🤖  KAZI AI — دستیار هوشمند کازی           ║
+╠═══════════════════════════════════════════════════════╣
+║                                                       ║
+║  📡  Server IP  : 10.16.94.81                        ║
+║  🔌  Port       : 8765                               ║
+║  📱  Mobile App : http://10.16.94.81:8765/          ║
+║  🔑  Auth Token : kazi-secret-token-20...           ║
+║  🔄  n8n URL    : http://localhost:5678              ║
+║  🧠  AI Model   : llama-3.3-70b-versatile            ║
+║                                                       ║
+║  ✅  Open Mobile App URL in Android Chrome            ║
+║  ✅  Install as PWA (Add to Home Screen)              ║
+╚═══════════════════════════════════════════════════════╝
+
+2026-05-25 17:02:50,020 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 17:02:50,342 [INFO] KaziAI: 📱 Connected: client #2091182565136 | Total: 1
+2026-05-25 17:02:50,532 [INFO] KaziAI: 📱 Connected: client #2091183068288 | Total: 2
+2026-05-25 17:02:54,487 [INFO] KaziAI: 📱 Connected: client #2091182763344 | Total: 3
+2026-05-25 17:03:01,039 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 17:03:01,040 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+OK! Groq rotator initialized with 4 key(s)
+2026-05-25 17:03:01,431 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 17:03:01,432 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 17:03:01,432 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+
+╔═══════════════════════════════════════════════════════╗
+║           🤖  KAZI AI — دستیار هوشمند کازی           ║
+╠═══════════════════════════════════════════════════════╣
+║                                                       ║
+║  📡  Server IP  : 10.16.94.81                        ║
+║  🔌  Port       : 8765                               ║
+║  📱  Mobile App : http://10.16.94.81:8765/          ║
+║  🔑  Auth Token : kazi-secret-token-20...           ║
+║  🔄  n8n URL    : http://localhost:5678              ║
+║  🧠  AI Model   : llama-3.3-70b-versatile            ║
+║                                                       ║
+║  ✅  Open Mobile App URL in Android Chrome            ║
+║  ✅  Install as PWA (Add to Home Screen)              ║
+╚═══════════════════════════════════════════════════════╝
+
+2026-05-25 17:03:01,472 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 17:03:03,938 [INFO] KaziAI: 📱 Connected: client #2398008207120 | Total: 1
+2026-05-25 17:03:04,140 [INFO] KaziAI: 📱 Connected: client #2398008774592 | Total: 2
+2026-05-25 17:03:04,324 [INFO] KaziAI: 📱 Connected: client #2398008421424 | Total: 3
+2026-05-25 17:03:50,208 [INFO] KaziAI: 📱 Disconnected: client #2398008774592
+2026-05-25 17:03:50,208 [INFO] KaziAI: 📱 Disconnected: client #2398008421424
+2026-05-25 17:03:50,209 [INFO] KaziAI: 📱 Disconnected: client #2398008207120
+2026-05-25 17:04:56,007 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 17:04:56,007 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+OK! Groq rotator initialized with 4 key(s)
+2026-05-25 17:04:56,385 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 17:04:56,385 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 17:04:56,385 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+
+╔═══════════════════════════════════════════════════════╗
+║           🤖  KAZI AI — دستیار هوشمند کازی           ║
+╠═══════════════════════════════════════════════════════╣
+║                                                       ║
+║  📡  Server IP  : 10.16.94.81                        ║
+║  🔌  Port       : 8765                               ║
+║  📱  Mobile App : http://10.16.94.81:8765/          ║
+║  🔑  Auth Token : kazi-secret-token-20...           ║
+║  🔄  n8n URL    : http://localhost:5678              ║
+║  🧠  AI Model   : llama-3.3-70b-versatile            ║
+║                                                       ║
+║  ✅  Open Mobile App URL in Android Chrome            ║
+║  ✅  Install as PWA (Add to Home Screen)              ║
+╚═══════════════════════════════════════════════════════╝
+
+2026-05-25 17:04:56,407 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 17:04:56,587 [INFO] KaziAI: 📱 Connected: client #2086504326928 | Total: 1
+2026-05-25 17:04:57,509 [INFO] KaziAI: 📱 Connected: client #2086504894400 | Total: 2
+2026-05-25 17:05:01,589 [INFO] KaziAI: 📱 Connected: client #2086504541232 | Total: 3
+  File "C:\KaziAI\windows\kazi_server.py", line 230
+    elif intent == "messenger":
+IndentationError: expected an indented block after 'elif' statement on line 228
+  File "C:\KaziAI\windows\kazi_server.py", line 230
+    elif intent == "messenger":
+IndentationError: expected an indented block after 'elif' statement on line 228
+  File "C:\KaziAI\windows\kazi_server.py", line 230
+    elif intent == "messenger":
+IndentationError: expected an indented block after 'elif' statement on line 228

@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="theme-color" content="#0a0a1a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>KAZI AI</title>
+<link rel="manifest" href="data:application/json,{%22name%22:%22Kazi AI%22,%22short_name%22:%22Kazi%22,%22start_url%22:%22/%22,%22display%22:%22standalone%22,%22background_color%22:%22%230a0a1a%22,%22theme_color%22:%22%236c63ff%22}">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #0a0a1a;
+    color: #e0e0ff;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  /* Header */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    background: rgba(108,99,255,0.1);
+    border-bottom: 1px solid rgba(108,99,255,0.2);
+    flex-shrink: 0;
+  }
+  .logo { font-size: 20px; font-weight: 700; color: #6c63ff; letter-spacing: 3px; }
+  .status-dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: #ff4444; transition: background 0.3s;
+  }
+  .status-dot.connected { background: #44ff88; }
+  .status-text { font-size: 12px; color: #888; margin-right: 6px; }
+  .header-right { display: flex; align-items: center; gap: 8px; }
+  .settings-btn {
+    background: none; border: none; color: #6c63ff;
+    font-size: 20px; cursor: pointer; padding: 4px;
+  }
+
+  /* Messages area */
+  .messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .message {
+    max-width: 85%;
+    padding: 10px 14px;
+    border-radius: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    animation: fadeIn 0.3s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  .message.user {
+    background: rgba(108,99,255,0.25);
+    border: 1px solid rgba(108,99,255,0.4);
+    align-self: flex-end;
+    border-bottom-right-radius: 4px;
+  }
+  .message.kazi {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    align-self: flex-start;
+    border-bottom-left-radius: 4px;
+  }
+  .message.system {
+    background: rgba(255,170,0,0.1);
+    border: 1px solid rgba(255,170,0,0.3);
+    align-self: center;
+    text-align: center;
+    font-size: 12px;
+    color: #ffaa00;
+  }
+  .message.error-msg {
+    background: rgba(255,68,68,0.1);
+    border: 1px solid rgba(255,68,68,0.3);
+    align-self: center;
+    text-align: center;
+    font-size: 12px;
+    color: #ff8888;
+  }
+  .msg-label {
+    font-size: 10px;
+    color: #6c63ff;
+    margin-bottom: 4px;
+    font-weight: 600;
+  }
+
+  /* Cards for data */
+  .data-card {
+    background: rgba(108,99,255,0.08);
+    border: 1px solid rgba(108,99,255,0.2);
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin: 4px 0;
+    font-size: 13px;
+  }
+  .data-card h4 { color: #6c63ff; font-size: 12px; margin-bottom: 4px; }
+  .data-card p { color: #ccc; font-size: 12px; }
+
+  /* Voice area */
+  .voice-area {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: rgba(0,0,0,0.3);
+    border-top: 1px solid rgba(108,99,255,0.15);
+    flex-shrink: 0;
+  }
+  .voice-status {
+    font-size: 12px;
+    color: #888;
+    text-align: center;
+  }
+  .voice-status.listening { color: #44ff88; animation: pulse 1.5s infinite; }
+  .voice-status.processing { color: #ffaa00; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.5; } }
+
+  .mic-btn {
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6c63ff, #4a42cc);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 4px 20px rgba(108,99,255,0.4);
+    transition: all 0.2s;
+    position: relative;
+  }
+  .mic-btn:active { transform: scale(0.95); }
+  .mic-btn.active {
+    background: linear-gradient(135deg, #ff4444, #cc2222);
+    box-shadow: 0 4px 20px rgba(255,68,68,0.5);
+    animation: micPulse 1s infinite;
+  }
+  @keyframes micPulse {
+    0%,100% { box-shadow: 0 4px 20px rgba(255,68,68,0.5); }
+    50% { box-shadow: 0 4px 40px rgba(255,68,68,0.8); }
+  }
+  .mic-rings {
+    position: absolute;
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    border: 2px solid rgba(108,99,255,0.3);
+    animation: ring 2s infinite;
+    display: none;
+  }
+  .mic-btn.active .mic-rings { display: block; }
+  @keyframes ring {
+    0% { transform: scale(0.8); opacity: 1; }
+    100% { transform: scale(1.5); opacity: 0; }
+  }
+
+  /* Text input */
+  .text-input-area {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    padding: 0 4px;
+  }
+  .text-input {
+    flex: 1;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(108,99,255,0.3);
+    border-radius: 20px;
+    padding: 8px 14px;
+    color: #e0e0ff;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
+    direction: rtl;
+  }
+  .text-input:focus { border-color: rgba(108,99,255,0.7); }
+  .send-btn {
+    background: linear-gradient(135deg, #6c63ff, #4a42cc);
+    border: none;
+    border-radius: 50%;
+    width: 40px; height: 40px;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* Settings Modal */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    z-index: 100;
+    align-items: flex-end;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal {
+    background: #12122a;
+    border-radius: 20px 20px 0 0;
+    padding: 24px;
+    width: 100%;
+    border-top: 2px solid rgba(108,99,255,0.3);
+    max-height: 85vh;
+    overflow-y: auto;
+  }
+  .modal-title {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: #6c63ff;
+    margin-bottom: 20px;
+  }
+  .form-group { margin-bottom: 16px; }
+  .form-label { font-size: 12px; color: #888; margin-bottom: 6px; display: block; text-align: right; }
+  .form-input {
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(108,99,255,0.3);
+    border-radius: 10px;
+    padding: 10px 14px;
+    color: #e0e0ff;
+    font-size: 14px;
+    outline: none;
+    direction: ltr;
+    text-align: left;
+  }
+  .form-input:focus { border-color: rgba(108,99,255,0.7); }
+  .form-hint { font-size: 11px; color: #555; margin-top: 4px; text-align: right; }
+  .btn-save {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #6c63ff, #4a42cc);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-family: inherit;
+  }
+  .btn-test {
+    width: 100%;
+    padding: 12px;
+    background: rgba(108,99,255,0.15);
+    border: 1px solid rgba(108,99,255,0.3);
+    border-radius: 12px;
+    color: #6c63ff;
+    font-size: 14px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-family: inherit;
+  }
+  .btn-cancel {
+    width: 100%;
+    padding: 12px;
+    background: none;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    color: #888;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .pwa-hint {
+    text-align: center;
+    font-size: 11px;
+    color: #555;
+    margin-top: 16px;
+    line-height: 1.6;
+  }
+
+  /* Wake indicator */
+  .wake-indicator {
+    position: fixed;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #6c63ff, #4a42cc);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    display: none;
+    z-index: 50;
+    box-shadow: 0 4px 20px rgba(108,99,255,0.5);
+  }
+  .wake-indicator.show { display: block; animation: fadeIn 0.3s ease; }
+
+  /* Scrollbar */
+  .messages::-webkit-scrollbar { width: 4px; }
+  .messages::-webkit-scrollbar-track { background: transparent; }
+  .messages::-webkit-scrollbar-thumb { background: rgba(108,99,255,0.3); border-radius: 2px; }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <button class="settings-btn" onclick="openSettings()">⚙️</button>
+  <div class="logo">KAZI</div>
+  <div class="header-right">
+    <span class="status-text" id="statusText">خطا در اتصال</span>
+    <div class="status-dot" id="statusDot"></div>
+  </div>
+</div>
+
+<!-- Wake Indicator -->
+<div class="wake-indicator" id="wakeIndicator">🎤 کازی گوش میده...</div>
+
+<!-- Messages -->
+<div class="messages" id="messages">
+  <div class="message system">سلام! بگو «Hey Kazi» یا دکمه میکروفون رو فشار بده</div>
+</div>
+
+<!-- Voice Area -->
+<div class="voice-area">
+  <div class="voice-status" id="voiceStatus">🎤 دکمه رو بزن و صحبت کن</div>
+  <button class="mic-btn" id="micBtn" onclick="toggleListening()">
+    <div class="mic-rings"></div>
+    🎤
+  </button>
+  <div class="text-input-area">
+    <button class="send-btn" onclick="sendText()">➤</button>
+    <input type="text" class="text-input" id="textInput" placeholder="یا اینجا تایپ کن..." onkeypress="if(event.key==='Enter') sendText()">
+  </div>
+</div>
+
+<!-- Settings Modal -->
+<div class="modal-overlay" id="settingsModal">
+  <div class="modal">
+    <div class="modal-title">⚙️ تنظیمات کازی</div>
+
+    <div class="form-group">
+      <label class="form-label">آدرس سرور (IP ویندوز یا آدرس ngrok)</label>
+      <input type="text" class="form-input" id="serverUrl" placeholder="مثال: bullseye-xxx.ngrok-free.dev یا 192.168.1.100">
+      <div class="form-hint">اگه از ngrok استفاده میکنی، فقط آدرس بدون https:// بنویس</div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">پورت (فقط برای IP محلی)</label>
+      <input type="text" class="form-input" id="serverPort" placeholder="8765" value="8765">
+      <div class="form-hint">اگه از ngrok استفاده میکنی، این فیلد مهم نیست</div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">توکن امنیتی</label>
+      <input type="text" class="form-input" id="authToken" placeholder="kazi-secret-token-2024">
+    </div>
+
+    <button class="btn-save" onclick="saveSettings()">💾 ذخیره و وصل شو</button>
+    <button class="btn-test" onclick="testConnection()">🔗 تست اتصال</button>
+    <button class="btn-cancel" onclick="closeSettings()">انصراف</button>
+
+    <div class="pwa-hint">
+      برای نصب به عنوان PWA: گزینه «افزودن به صفحه اصلی» رو<br>از منوی مرورگر کروم اندروید انتخاب کن
+    </div>
+  </div>
+</div>
+
+<script>
+// =====================
+// CONFIG & STATE
+// =====================
+let config = {
+  serverUrl: localStorage.getItem('kaziServerUrl') || '',
+  serverPort: localStorage.getItem('kaziServerPort') || '8765',
+  authToken: localStorage.getItem('kaziAuthToken') || 'kazi-secret-token-2024'
+};
+
+let ws = null;
+let isConnected = false;
+let isListening = false;
+let recognition = null;
+let wakeDetected = false;
+let continuousMode = false;
+let mediaStream = null;
+
+// =====================
+// WEBSOCKET URL BUILDER
+// =====================
+function buildWsUrl(serverUrl, port) {
+  if (!serverUrl) return null;
+  serverUrl = serverUrl.trim().replace(/^https?:\/\//, '').replace(/\/$/, '');
+
+  // ngrok or any domain (not a local IP)
+  const isLocalIP = /^\d+\.\d+\.\d+\.\d+$/.test(serverUrl) || serverUrl === 'localhost';
+
+  if (isLocalIP) {
+    return `ws://${serverUrl}:${port}/ws`;
+  } else {
+    // ngrok or other domain - use wss:// without port
+    return `wss://${serverUrl}/ws`;
+  }
+}
+
+// =====================
+// WEBSOCKET
+// =====================
+function connect() {
+  if (!config.serverUrl) {
+    addMessage('system', 'لطفاً ابتدا تنظیمات رو کامل کن ⚙️');
+    openSettings();
+    return;
+  }
+
+  const wsUrl = buildWsUrl(config.serverUrl, config.serverPort);
+  if (!wsUrl) return;
+
+  updateStatus(false, 'در حال اتصال...');
+
+  try {
+    ws = new WebSocket(wsUrl);
+
+    ws.onopen = () => {
+      isConnected = true;
+      updateStatus(true, 'متصل');
+      // Token is sent with each command - no separate auth needed
+    };
+
+    ws.onmessage = (event) => {
+      try {
+        const data = JSON.parse(event.data);
+        handleServerMessage(data);
+      } catch (e) {
+        addMessage('kazi', event.data);
+      }
+    };
+
+    ws.onclose = () => {
+      isConnected = false;
+      updateStatus(false, 'اتصال قطع شد');
+      setTimeout(() => { if (config.serverUrl) connect(); }, 5000);
+    };
+
+    ws.onerror = (err) => {
+      isConnected = false;
+      updateStatus(false, 'خطا در اتصال');
+    };
+  } catch (e) {
+    updateStatus(false, 'خطا: ' + e.message);
+  }
+}
+
+function updateStatus(connected, text) {
+  document.getElementById('statusDot').className = 'status-dot' + (connected ? ' connected' : '');
+  document.getElementById('statusText').textContent = text;
+}
+
+// =====================
+// MESSAGE HANDLING
+// =====================
+function handleServerMessage(data) {
+  const type = data.type || '';
+
+  // Welcome message from server on connect
+  if (type === 'welcome') {
+    const msg = data.message || 'کازی آماده‌ست!';
+    addMessage('kazi', msg);
+    speak(msg);
+    return;
+  }
+
+  // Thinking indicator
+  if (type === 'thinking') {
+    document.getElementById('voiceStatus').textContent = '⏳ کازی داره فکر میکنه...';
+    document.getElementById('voiceStatus').className = 'voice-status processing';
+    return;
+  }
+
+  // Error from server (e.g. bad token)
+  if (type === 'error') {
+    const msg = data.message || 'خطا';
+    addMessage('error-msg', '❌ ' + msg);
+    return;
+  }
+
+  // Main response from server
+  if (type === 'response') {
+    const result = data.result || {};
+    const reply = result.response || result.reply || result.message || '';
+    const intent = result.intent || '';
+    const resultData = result.data;
+
+    document.getElementById('voiceStatus').textContent = '🎤 دکمه رو بزن و صحبت کن';
+    document.getElementById('voiceStatus').className = 'voice-status';
+
+    if (reply) {
+      speak(reply);
+      addMessage('kazi', reply);
+    }
+
+    if (resultData) {
+      renderResult(intent, resultData);
+    }
+    return;
+  }
+
+  // Pong
+  if (type === 'pong') return;
+
+  // Fallback - try to show something useful
+  const reply = data.reply || data.message || '';
+  if (reply) {
+    speak(reply);
+    addMessage('kazi', reply);
+  }
+}
+
+function renderResult(intent, result) {
+  const msgs = document.getElementById('messages');
+
+  if (intent === 'email') {
+    // Handle error
+    if (result.error) {
+      addMessage('error-msg', '❌ ' + result.error);
+      return;
+    }
+    // Handle accounts list
+    if (result.accounts) {
+      const card = document.createElement('div');
+      card.className = 'message kazi';
+      const list = result.accounts.map(a => `📧 ${a.name}: ${a.email} (${a.status})`).join('<br>');
+      card.innerHTML = `<div class="msg-label">KAZI</div><div class="data-card"><h4>📬 اکانت‌های ایمیل</h4><p>${list}</p></div>`;
+      msgs.appendChild(card);
+      scrollToBottom();
+      return;
+    }
+    // Handle messages list
+    const emailList = result.messages || (Array.isArray(result) ? result : []);
+    if (emailList.length === 0) {
+      addMessage('kazi', '📭 ایمیل خوانده‌نشده‌ای نداری!');
+      return;
+    }
+    emailList.slice(0, 5).forEach(email => {
+      const card = document.createElement('div');
+      card.className = 'message kazi';
+      card.innerHTML = `
+        <div class="data-card">
+          <h4>📧 ${escapeHtml(email.subject || 'بدون موضوع')}</h4>
+          <p>از: ${escapeHtml(email.from || '')}</p>
+          <p>${escapeHtml((email.body || '').substring(0, 100))}...</p>
+        </div>`;
+      msgs.appendChild(card);
+    });
+  } else if (intent === 'file' && Array.isArray(result)) {
+    const card = document.createElement('div');
+    card.className = 'message kazi';
+    card.innerHTML = `<div class="data-card"><h4>📁 فایل‌ها</h4><p>${result.map(f => escapeHtml(f)).join('<br>')}</p></div>`;
+    msgs.appendChild(card);
+  } else if (intent === 'system' && typeof result === 'object') {
+    const card = document.createElement('div');
+    card.className = 'message kazi';
+    const info = Object.entries(result).map(([k,v]) => `${k}: ${v}`).join('<br>');
+    card.innerHTML = `<div class="data-card"><h4>💻 سیستم</h4><p>${escapeHtml(info)}</p></div>`;
+    msgs.appendChild(card);
+  }
+
+  scrollToBottom();
+}
+
+function escapeHtml(str) {
+  return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+// =====================
+// VOICE RECOGNITION
+// =====================
+function initSpeechRecognition() {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) {
+    document.getElementById('voiceStatus').textContent = '❌ مرورگر از صدا پشتیبانی نمیکنه';
+    return false;
+  }
+
+  recognition = new SR();
+  recognition.continuous = false;
+  recognition.interimResults = false;
+  recognition.lang = 'fa-IR';
+  recognition.maxAlternatives = 3;
+
+  recognition.onstart = () => {
+    isListening = true;
+    document.getElementById('micBtn').classList.add('active');
+    document.getElementById('voiceStatus').textContent = '🎤 گوش میدم...';
+    document.getElementById('voiceStatus').className = 'voice-status listening';
+  };
+
+  recognition.onresult = (event) => {
+    const results = event.results[0];
+    let transcript = '';
+    for (let i = 0; i < results.length; i++) {
+      if (results[i].confidence > 0.3) {
+        transcript = results[i].transcript;
+        break;
+      }
+    }
+    if (!transcript) transcript = results[0].transcript;
+    transcript = transcript.trim();
+
+    handleVoiceInput(transcript);
+  };
+
+  recognition.onerror = (event) => {
+    isListening = false;
+    document.getElementById('micBtn').classList.remove('active');
+
+    if (event.error === 'no-speech') {
+      document.getElementById('voiceStatus').textContent = '🎤 صدایی شنیده نشد';
+      document.getElementById('voiceStatus').className = 'voice-status';
+    } else if (event.error === 'network') {
+      document.getElementById('voiceStatus').textContent = '🌐 خطای شبکه - دوباره امتحان کن';
+      document.getElementById('voiceStatus').className = 'voice-status';
+      // Auto retry after delay
+      setTimeout(() => {
+        document.getElementById('voiceStatus').textContent = '🎤 دکمه رو بزن';
+      }, 3000);
+    } else if (event.error === 'not-allowed') {
+      document.getElementById('voiceStatus').textContent = '❌ دسترسی میکروفون رد شد';
+      addMessage('error-msg', '❌ لطفاً دسترسی میکروفون رو در تنظیمات Chrome بده');
+    } else {
+      document.getElementById('voiceStatus').textContent = '❌ خطا: ' + event.error;
+    }
+  };
+
+  recognition.onend = () => {
+    isListening = false;
+    document.getElementById('micBtn').classList.remove('active');
+    if (!wakeDetected) {
+      document.getElementById('voiceStatus').textContent = '🎤 دکمه رو بزن و صحبت کن';
+      document.getElementById('voiceStatus').className = 'voice-status';
+    }
+  };
+
+  return true;
+}
+
+function handleVoiceInput(transcript) {
+  if (!transcript) return;
+
+  const lower = transcript.toLowerCase();
+  const isWakeWord = lower.includes('hey kazi') || lower.includes('هی کازی') ||
+                     lower.includes('کازی') || lower.includes('kazi');
+
+  if (!wakeDetected) {
+    if (isWakeWord) {
+      wakeDetected = true;
+      showWakeIndicator();
+      addMessage('user', transcript);
+      // Clean the wake word from command
+      let cmd = transcript
+        .replace(/hey kazi/gi, '')
+        .replace(/هی کازی/g, '')
+        .replace(/کازی/g, '')
+        .replace(/kazi/gi, '')
+        .trim();
+
+      if (cmd.length > 2) {
+        sendCommand(cmd);
+      } else {
+        addMessage('kazi', 'بله، در خدمتم! 🤖 چی میخوای؟');
+        speak('بله، در خدمتم');
+        // Listen again for command
+        setTimeout(() => { wakeDetected = true; startListening(); }, 500);
+      }
+    }
+  } else {
+    addMessage('user', transcript);
+    sendCommand(transcript);
+    wakeDetected = false;
+  }
+}
+
+function showWakeIndicator() {
+  const el = document.getElementById('wakeIndicator');
+  el.classList.add('show');
+  setTimeout(() => el.classList.remove('show'), 3000);
+}
+
+function toggleListening() {
+  if (!recognition && !initSpeechRecognition()) return;
+
+  if (isListening) {
+    recognition.stop();
+  } else {
+    wakeDetected = true; // Treat manual press as wake word activated
+    startListening();
+  }
+}
+
+function startListening() {
+  if (!recognition) initSpeechRecognition();
+  if (!recognition || isListening) return;
+
+  // Try different languages
+  recognition.lang = 'fa-IR';
+  try {
+    recognition.start();
+  } catch(e) {
+    setTimeout(() => {
+      try { recognition.start(); } catch(e2) {}
+    }, 200);
+  }
+}
+
+// =====================
+// SEND COMMAND
+// =====================
+function sendCommand(text) {
+  if (!text || !text.trim()) return;
+
+  document.getElementById('voiceStatus').textContent = '⏳ در حال پردازش...';
+  document.getElementById('voiceStatus').className = 'voice-status processing';
+
+  if (isConnected && ws && ws.readyState === WebSocket.OPEN) {
+    ws.send(JSON.stringify({
+      type: 'command',
+      text: text,
+      token: config.authToken
+    }));
+  } else {
+    addMessage('error-msg', '❌ سرور وصل نیست. تنظیمات رو چک کن ⚙️');
+  }
+
+  setTimeout(() => {
+    document.getElementById('voiceStatus').textContent = '🎤 دکمه رو بزن و صحبت کن';
+    document.getElementById('voiceStatus').className = 'voice-status';
+  }, 3000);
+}
+
+function sendText() {
+  const input = document.getElementById('textInput');
+  const text = input.value.trim();
+  if (!text) return;
+  addMessage('user', text);
+  sendCommand(text);
+  input.value = '';
+}
+
+// =====================
+// TTS
+// =====================
+function speak(text) {
+  if (!window.speechSynthesis) return;
+  window.speechSynthesis.cancel();
+  const utt = new SpeechSynthesisUtterance(text);
+  utt.lang = /[آ-ی]/.test(text) ? 'fa-IR' : 'en-US';
+  utt.rate = 1.0;
+  utt.volume = 1.0;
+  window.speechSynthesis.speak(utt);
+}
+
+// =====================
+// MESSAGES UI
+// =====================
+function addMessage(type, text) {
+  const msgs = document.getElementById('messages');
+  const div = document.createElement('div');
+  div.className = `message ${type}`;
+  if (type === 'kazi') {
+    div.innerHTML = `<div class="msg-label">KAZI</div>${text}`;
+  } else {
+    div.textContent = text;
+  }
+  msgs.appendChild(div);
+  scrollToBottom();
+}
+
+function scrollToBottom() {
+  const msgs = document.getElementById('messages');
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+// =====================
+// SETTINGS
+// =====================
+function openSettings() {
+  document.getElementById('serverUrl').value = config.serverUrl;
+  document.getElementById('serverPort').value = config.serverPort;
+  document.getElementById('authToken').value = config.authToken;
+  document.getElementById('settingsModal').classList.add('open');
+}
+
+function closeSettings() {
+  document.getElementById('settingsModal').classList.remove('open');
+}
+
+function saveSettings() {
+  const url = document.getElementById('serverUrl').value.trim();
+  const port = document.getElementById('serverPort').value.trim() || '8765';
+  const token = document.getElementById('authToken').value.trim();
+
+  if (!url) {
+    alert('لطفاً آدرس سرور رو وارد کن');
+    return;
+  }
+
+  config.serverUrl = url;
+  config.serverPort = port;
+  config.authToken = token;
+
+  localStorage.setItem('kaziServerUrl', url);
+  localStorage.setItem('kaziServerPort', port);
+  localStorage.setItem('kaziAuthToken', token);
+
+  closeSettings();
+
+  // Reconnect
+  if (ws) { try { ws.close(); } catch(e) {} }
+  setTimeout(connect, 500);
+}
+
+function testConnection() {
+  const url = document.getElementById('serverUrl').value.trim();
+  const port = document.getElementById('serverPort').value.trim() || '8765';
+
+  if (!url) { alert('آدرس سرور رو وارد کن'); return; }
+
+  const wsUrl = buildWsUrl(url, port);
+  addMessage('system', '🔗 تست اتصال به: ' + wsUrl);
+  closeSettings();
+
+  const testWs = new WebSocket(wsUrl);
+  const timeout = setTimeout(() => {
+    testWs.close();
+    addMessage('error-msg', '❌ اتصال ناموفق - سرور جواب نداد');
+  }, 8000);
+
+  testWs.onopen = () => {
+    clearTimeout(timeout);
+    addMessage('system', '✅ اتصال موفق! حالا ذخیره کن');
+    testWs.close();
+  };
+  testWs.onerror = () => {
+    clearTimeout(timeout);
+    addMessage('error-msg', '❌ اتصال ناموفق - آدرس رو چک کن');
+  };
+}
+
+// =====================
+// INIT
+// =====================
+window.addEventListener('load', () => {
+  // Init speech
+  initSpeechRecognition();
+
+  // Connect if config exists
+  if (config.serverUrl) {
+    connect();
+  } else {
+    addMessage('system', 'برای شروع، ابتدا تنظیمات رو کامل کن ⚙️');
+    setTimeout(openSettings, 1000);
+  }
+});
+
+// Handle visibility change - reconnect when app comes to foreground
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && !isConnected && config.serverUrl) {
+    connect();
+  }
+});
+</script>
+</body>
+</html>

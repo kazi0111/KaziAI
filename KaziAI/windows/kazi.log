@@ -1,0 +1,1104 @@
+2026-05-24 20:05:01,278 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-24 20:05:01,354 [INFO] KaziAI.Email: 📧 Email Handler → n8n at http://localhost:5678
+2026-05-24 20:05:01,355 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-24 20:05:01,356 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-24 20:05:01,359 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-24 22:49:12,926 [INFO] KaziAI: 📱 Connected: client #2734966158224 | Total: 1
+2026-05-24 22:49:41,677 [INFO] KaziAI: 🎙️  Input: Hey kazi
+2026-05-24 22:49:42,790 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 22:49:42,846 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=greeting
+2026-05-24 22:54:25,827 [INFO] KaziAI: 📱 Disconnected: client #2734966158224
+2026-05-24 22:54:33,429 [INFO] KaziAI: 📱 Connected: client #2734966658176 | Total: 1
+2026-05-24 22:56:53,727 [INFO] KaziAI: 📱 Disconnected: client #2734966658176
+2026-05-24 23:07:07,349 [INFO] KaziAI: 📱 Connected: client #2734966435728 | Total: 1
+2026-05-24 23:07:17,707 [INFO] KaziAI: 📱 Disconnected: client #2734966435728
+2026-05-24 23:08:18,808 [INFO] KaziAI: 📱 Connected: client #2734966352048 | Total: 1
+2026-05-24 23:10:15,042 [INFO] KaziAI: 📱 Disconnected: client #2734966352048
+2026-05-24 23:10:41,203 [INFO] KaziAI: 📱 Connected: client #2734967909712 | Total: 1
+2026-05-24 23:11:42,306 [INFO] KaziAI: 📱 Disconnected: client #2734967909712
+2026-05-24 23:18:34,641 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-24 23:18:34,645 [INFO] KaziAI.Email: 📧 Email Handler → n8n at http://localhost:5678
+2026-05-24 23:18:34,645 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-24 23:18:34,645 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-24 23:18:34,649 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-24 23:27:11,747 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-24 23:27:11,750 [INFO] KaziAI.Email: 📧 Email Handler → n8n at http://localhost:5678
+2026-05-24 23:27:11,751 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-24 23:27:11,751 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-24 23:27:11,753 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-24 23:27:57,750 [INFO] KaziAI: 📱 Connected: client #1962274595984 | Total: 1
+2026-05-24 23:28:43,190 [INFO] KaziAI: 📱 Disconnected: client #1962274595984
+2026-05-24 23:28:44,013 [INFO] KaziAI: 📱 Connected: client #1962274938368 | Total: 1
+2026-05-24 23:28:48,822 [INFO] KaziAI: 📱 Connected: client #1962274664912 | Total: 2
+2026-05-24 23:30:40,977 [INFO] KaziAI: 📱 Connected: client #1962274566720 | Total: 3
+2026-05-24 23:31:50,882 [INFO] KaziAI: 📱 Disconnected: client #1962274566720
+2026-05-24 23:31:51,176 [INFO] KaziAI: 📱 Connected: client #1962275259216 | Total: 3
+2026-05-24 23:32:56,727 [INFO] KaziAI: 📱 Disconnected: client #1962275259216
+2026-05-24 23:33:35,751 [INFO] KaziAI: 📱 Connected: client #1962275475280 | Total: 3
+2026-05-24 23:33:36,316 [INFO] KaziAI: 📱 Connected: client #1962275399376 | Total: 4
+2026-05-24 23:35:14,709 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-24 23:35:15,925 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:35:16,001 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-24 23:35:38,303 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-24 23:35:38,601 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:35:38,605 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-24 23:36:44,157 [INFO] KaziAI: 📱 Disconnected: client #1962274664912
+2026-05-24 23:36:44,940 [INFO] KaziAI: 📱 Connected: client #1962274651792 | Total: 4
+2026-05-24 23:36:49,736 [INFO] KaziAI: 📱 Connected: client #1962278033152 | Total: 5
+2026-05-24 23:36:58,521 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-24 23:36:59,098 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:36:59,118 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-24 23:37:01,353 [INFO] KaziAI: 📱 Disconnected: client #1962275475280
+2026-05-24 23:37:01,357 [INFO] KaziAI: 📱 Disconnected: client #1962275399376
+2026-05-24 23:42:33,631 [INFO] KaziAI: 📱 Disconnected: client #1962278033152
+2026-05-24 23:42:33,653 [INFO] KaziAI: 📱 Disconnected: client #1962274651792
+2026-05-24 23:42:33,658 [INFO] KaziAI: 📱 Disconnected: client #1962274938368
+2026-05-24 23:42:34,022 [INFO] KaziAI: 📱 Connected: client #1962278493936 | Total: 1
+2026-05-24 23:42:44,166 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-24 23:42:44,697 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:42:44,712 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-24 23:43:54,222 [INFO] KaziAI: 📱 Disconnected: client #1962278493936
+2026-05-24 23:43:54,507 [INFO] KaziAI: 📱 Connected: client #1962278913520 | Total: 1
+2026-05-24 23:43:56,850 [INFO] KaziAI: 📱 Disconnected: client #1962278913520
+2026-05-24 23:43:57,110 [INFO] KaziAI: 📱 Connected: client #1962278913808 | Total: 1
+2026-05-24 23:44:04,271 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-24 23:44:04,533 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:44:04,536 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-24 23:44:10,510 [INFO] KaziAI: 📱 Disconnected: client #1962278913808
+2026-05-24 23:44:11,243 [INFO] KaziAI: 📱 Connected: client #1962278913808 | Total: 1
+2026-05-24 23:44:16,069 [INFO] KaziAI: 📱 Connected: client #1962278913952 | Total: 2
+2026-05-24 23:44:17,641 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-24 23:44:17,967 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:44:17,969 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-24 23:44:27,043 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-24 23:44:27,340 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:44:27,342 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=greeting
+2026-05-24 23:46:41,439 [INFO] KaziAI: 📱 Disconnected: client #1962278913808
+2026-05-24 23:46:41,447 [INFO] KaziAI: 📱 Disconnected: client #1962278913952
+2026-05-24 23:46:41,817 [INFO] KaziAI: 📱 Connected: client #1962278913952 | Total: 1
+2026-05-24 23:49:01,777 [INFO] KaziAI: 📱 Connected: client #1962278914960 | Total: 2
+2026-05-24 23:49:12,011 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-24 23:49:12,554 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:49:12,581 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-24 23:49:27,941 [INFO] KaziAI: 🎙️  Input: hello
+2026-05-24 23:49:28,219 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:49:28,225 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-24 23:49:44,792 [INFO] KaziAI: 📱 Disconnected: client #1962278914960
+2026-05-24 23:51:03,912 [INFO] KaziAI: 📱 Disconnected: client #1962278913952
+2026-05-24 23:51:04,207 [INFO] KaziAI: 📱 Connected: client #1962278913952 | Total: 1
+2026-05-24 23:51:12,440 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-24 23:51:12,787 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:51:12,792 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-24 23:51:33,211 [INFO] KaziAI: 📱 Connected: client #1962278914816 | Total: 2
+2026-05-24 23:51:36,059 [INFO] KaziAI: 📱 Connected: client #1962278915392 | Total: 3
+2026-05-24 23:51:36,695 [INFO] KaziAI: 📱 Connected: client #1962278915536 | Total: 4
+2026-05-24 23:51:40,424 [INFO] KaziAI: 📱 Disconnected: client #1962278915392
+2026-05-24 23:51:40,430 [INFO] KaziAI: 📱 Disconnected: client #1962278914816
+2026-05-24 23:51:40,436 [INFO] KaziAI: 📱 Disconnected: client #1962278915536
+2026-05-25 00:04:46,488 [INFO] KaziAI: 📱 Disconnected: client #1962278913952
+2026-05-25 00:04:47,003 [INFO] KaziAI: 📱 Connected: client #1962278913952 | Total: 1
+2026-05-25 00:04:54,470 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-25 00:04:54,961 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:04:54,973 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 00:05:23,679 [INFO] KaziAI: 📱 Disconnected: client #1962278913952
+2026-05-25 00:05:23,948 [INFO] KaziAI: 📱 Connected: client #1962278915392 | Total: 1
+2026-05-25 00:05:44,082 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-25 00:05:44,425 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:05:44,428 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 00:05:50,277 [INFO] KaziAI: 📱 Connected: client #1962278916400 | Total: 2
+2026-05-25 00:05:55,181 [INFO] KaziAI: 📱 Connected: client #1962278917120 | Total: 3
+2026-05-25 00:05:55,810 [INFO] KaziAI: 📱 Connected: client #1962278917984 | Total: 4
+2026-05-25 00:05:55,951 [INFO] KaziAI: 📱 Disconnected: client #1962278916400
+2026-05-25 00:05:55,956 [INFO] KaziAI: 📱 Disconnected: client #1962278917120
+2026-05-25 00:05:55,963 [INFO] KaziAI: 📱 Disconnected: client #1962278917984
+2026-05-25 00:05:56,326 [INFO] KaziAI: 📱 Connected: client #1962278917120 | Total: 2
+2026-05-25 00:06:11,687 [INFO] KaziAI: 📱 Disconnected: client #1962278917120
+2026-05-25 00:06:12,389 [INFO] KaziAI: 📱 Connected: client #1962278918272 | Total: 2
+2026-05-25 00:06:17,303 [INFO] KaziAI: 📱 Connected: client #1962278918560 | Total: 3
+2026-05-25 00:06:29,168 [INFO] KaziAI: 📱 Disconnected: client #1962278918560
+2026-05-25 00:06:29,799 [INFO] KaziAI: 📱 Connected: client #1962278916112 | Total: 3
+2026-05-25 00:06:34,918 [INFO] KaziAI: 📱 Connected: client #1962278917408 | Total: 4
+2026-05-25 00:06:38,542 [INFO] KaziAI: 🎙️  Input: قاضی.
+2026-05-25 00:06:38,869 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:06:38,873 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=greeting
+2026-05-25 00:06:49,645 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-25 00:06:49,927 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:06:49,929 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 00:07:07,874 [INFO] KaziAI: 📱 Disconnected: client #1962278915392
+2026-05-25 00:07:08,614 [INFO] KaziAI: 📱 Connected: client #1962278915392 | Total: 4
+2026-05-25 00:07:13,451 [INFO] KaziAI: 📱 Connected: client #1962278916256 | Total: 5
+2026-05-25 00:07:20,005 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-25 00:07:20,673 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:07:20,677 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 00:07:29,100 [INFO] KaziAI: 📱 Disconnected: client #1962278916256
+2026-05-25 00:07:29,113 [INFO] KaziAI: 📱 Disconnected: client #1962278915392
+2026-05-25 00:07:29,385 [INFO] KaziAI: 📱 Connected: client #1962278915392 | Total: 4
+2026-05-25 00:07:34,502 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-25 00:07:34,781 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:07:34,784 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=greeting
+2026-05-25 00:08:38,198 [INFO] KaziAI: 📱 Disconnected: client #1962278918272
+2026-05-25 00:08:38,203 [INFO] KaziAI: 📱 Disconnected: client #1962278917408
+2026-05-25 00:08:38,204 [INFO] KaziAI: 📱 Disconnected: client #1962278916112
+2026-05-25 00:12:05,852 [INFO] KaziAI: 📱 Disconnected: client #1962278915392
+2026-05-25 00:12:06,176 [INFO] KaziAI: 📱 Connected: client #1962278915392 | Total: 1
+2026-05-25 00:12:14,786 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-25 00:12:15,279 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:12:15,296 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 00:12:33,716 [INFO] KaziAI: 🎙️  Input: فولدر رو باز کن تو سیستم
+2026-05-25 00:12:33,966 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:12:33,971 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 00:12:47,393 [INFO] KaziAI: 📱 Connected: client #1962278914240 | Total: 2
+2026-05-25 00:12:50,206 [INFO] KaziAI: 📱 Connected: client #1962278918992 | Total: 3
+2026-05-25 00:12:50,774 [INFO] KaziAI: 📱 Connected: client #1962278919712 | Total: 4
+2026-05-25 00:12:51,414 [INFO] KaziAI: 📱 Connected: client #1962278920432 | Total: 5
+2026-05-25 00:12:55,591 [INFO] KaziAI: 📱 Disconnected: client #1962278919712
+2026-05-25 00:12:55,595 [INFO] KaziAI: 📱 Disconnected: client #1962278918992
+2026-05-25 00:12:55,598 [INFO] KaziAI: 📱 Disconnected: client #1962278914240
+2026-05-25 00:12:55,600 [INFO] KaziAI: 📱 Disconnected: client #1962278920432
+2026-05-25 00:12:55,858 [INFO] KaziAI: 📱 Connected: client #1962278914240 | Total: 2
+2026-05-25 00:13:31,236 [INFO] KaziAI: 📱 Connected: client #1962278921152 | Total: 3
+2026-05-25 00:13:45,005 [INFO] KaziAI: 🎙️  Input: سلام خوبی
+2026-05-25 00:13:47,155 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:13:47,162 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 00:13:57,480 [INFO] KaziAI: 🎙️  Input: فایل بادی آنلاین رو باز کن
+2026-05-25 00:13:57,880 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:13:57,884 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_url
+2026-05-25 00:14:12,729 [INFO] KaziAI: 🎙️  Input: نه فایل بادیان مایت سیستم رو باز کن
+2026-05-25 00:14:13,279 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:14:13,281 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 00:15:01,061 [INFO] KaziAI: 🎙️  Input: سلام کازی
+2026-05-25 00:15:01,431 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:15:01,439 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=greeting
+2026-05-25 00:16:29,907 [INFO] KaziAI: 🎙️  Input: ایمیل‌های خوانده نشده‌ام رو باز کن
+2026-05-25 00:16:30,189 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:16:30,192 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=get_unread
+2026-05-25 00:16:30,197 [INFO] KaziAI.Email: 🔗 n8n call: email_gmail_get_unread → http://localhost:5678/webhook/kazi-gmail-unread
+2026-05-25 00:16:30,676 [ERROR] KaziAI.Email: ❌ n8n HTTP error: 404 Client Error: Not Found for url: http://localhost:5678/webhook/kazi-gmail-unread
+2026-05-25 00:16:30,677 [INFO] KaziAI.Email: 🔗 n8n call: email_outlook_get_unread → http://localhost:5678/webhook/kazi-outlook-unread
+2026-05-25 00:16:30,730 [ERROR] KaziAI.Email: ❌ n8n HTTP error: 404 Client Error: Not Found for url: http://localhost:5678/webhook/kazi-outlook-unread
+2026-05-25 00:16:30,731 [INFO] KaziAI.Email: 🔗 n8n call: email_yahoo_get_unread → http://localhost:5678/webhook/kazi-yahoo-unread
+2026-05-25 00:16:30,751 [ERROR] KaziAI.Email: ❌ n8n HTTP error: 404 Client Error: Not Found for url: http://localhost:5678/webhook/kazi-yahoo-unread
+2026-05-25 00:16:30,753 [INFO] KaziAI.Email: 🔗 n8n call: email_exchange_get_unread → http://localhost:5678/webhook/kazi-exchange-unread
+2026-05-25 00:16:30,771 [ERROR] KaziAI.Email: ❌ n8n HTTP error: 404 Client Error: Not Found for url: http://localhost:5678/webhook/kazi-exchange-unread
+2026-05-25 00:16:31,147 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:17:15,269 [INFO] KaziAI: 📱 Disconnected: client #1962278914240
+2026-05-25 00:17:15,274 [INFO] KaziAI: 📱 Disconnected: client #1962278921152
+2026-05-25 00:19:52,844 [INFO] KaziAI: 📱 Disconnected: client #1962278915392
+2026-05-25 00:22:23,219 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 00:22:23,221 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 00:22:23,222 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 00:22:23,225 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 00:22:28,376 [INFO] KaziAI: 📱 Connected: client #2374291295440 | Total: 1
+2026-05-25 00:22:50,194 [INFO] KaziAI: 📱 Connected: client #2374291491584 | Total: 2
+2026-05-25 00:22:58,676 [INFO] KaziAI: 🎙️  Input: ایمیل‌های خوانده نشده‌ام رو باز کن
+2026-05-25 00:22:59,025 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-25 00:22:59,027 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-05-25 00:23:16,671 [INFO] KaziAI: 🎙️  Input: می‌خوام چک کنی ببینی ایمیلم کدوم‌هاشو نخوندم اونو برای من بذار
+2026-05-25 00:23:16,751 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-25 00:23:16,752 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-05-25 00:23:45,662 [INFO] KaziAI: 📱 Connected: client #2374291749008 | Total: 3
+2026-05-25 00:25:14,787 [INFO] KaziAI: 📱 Disconnected: client #2374291749008
+2026-05-25 00:25:14,829 [INFO] KaziAI: 📱 Disconnected: client #2374291491584
+2026-05-25 00:32:00,575 [INFO] KaziAI: 📱 Connected: client #2374292204512 | Total: 2
+2026-05-25 00:32:00,606 [INFO] KaziAI: 📱 Connected: client #2374292372816 | Total: 3
+2026-05-25 00:32:01,323 [INFO] KaziAI: 📱 Connected: client #2374292907472 | Total: 4
+2026-05-25 00:32:06,340 [INFO] KaziAI: 📱 Disconnected: client #2374292204512
+2026-05-25 00:32:06,342 [INFO] KaziAI: 📱 Disconnected: client #2374292372816
+2026-05-25 00:32:06,343 [INFO] KaziAI: 📱 Disconnected: client #2374292907472
+2026-05-25 00:34:03,593 [INFO] KaziAI: 📱 Disconnected: client #2374291295440
+2026-05-25 00:34:44,349 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 00:34:44,350 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 00:34:44,350 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 00:34:44,353 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 00:41:34,307 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 00:41:34,308 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 00:41:34,309 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 00:41:34,311 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 00:41:46,028 [INFO] KaziAI: 📱 Connected: client #2275482390032 | Total: 1
+2026-05-25 00:41:52,107 [INFO] KaziAI: 📱 Disconnected: client #2275482390032
+2026-05-25 00:41:52,348 [INFO] KaziAI: 📱 Connected: client #2275482600112 | Total: 1
+2026-05-25 00:42:23,170 [INFO] KaziAI: 🎙️  Input: لیست ایمیلا رو بده
+2026-05-25 00:42:23,424 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-25 00:42:23,426 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+2026-05-25 00:44:25,603 [INFO] KaziAI: 📱 Disconnected: client #2275482600112
+2026-05-25 00:44:44,993 [INFO] KaziAI: 📱 Connected: client #2275482056272 | Total: 1
+2026-05-25 00:44:47,150 [INFO] KaziAI: 📱 Connected: client #2275483250448 | Total: 2
+2026-05-25 00:44:53,230 [INFO] KaziAI: 📱 Disconnected: client #2275482056272
+2026-05-25 00:44:53,232 [INFO] KaziAI: 📱 Disconnected: client #2275483250448
+2026-05-25 00:52:36,932 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 00:52:36,934 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 00:52:36,934 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 00:52:36,936 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 00:52:47,913 [INFO] KaziAI: 📱 Connected: client #1868845469200 | Total: 1
+2026-05-25 00:52:51,717 [INFO] KaziAI: 📱 Disconnected: client #1868845469200
+2026-05-25 00:52:52,031 [INFO] KaziAI: 📱 Connected: client #1868845712048 | Total: 1
+2026-05-25 00:52:57,816 [INFO] KaziAI: 🎙️  Input: سلام خوبی
+2026-05-25 00:52:58,254 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:52:58,264 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 00:53:09,296 [INFO] KaziAI: 🎙️  Input: ایمیلمو نشون بده
+2026-05-25 00:53:09,551 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:53:09,553 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 00:53:59,174 [INFO] KaziAI: 🎙️  Input: چرا حساب ایمیلم بالا نیومد
+2026-05-25 00:53:59,453 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:53:59,455 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=clarify
+2026-05-25 00:54:08,377 [INFO] KaziAI: 🎙️  Input: می‌خوام ایمیلمو باز کنی
+2026-05-25 00:54:08,628 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:54:08,630 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 00:55:21,310 [INFO] KaziAI: 📱 Connected: client #1868845938256 | Total: 2
+2026-05-25 00:55:31,604 [INFO] KaziAI: 🎙️  Input: ایمیلمو باز کن
+2026-05-25 00:55:32,958 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:55:32,966 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 00:55:45,425 [INFO] KaziAI: 🎙️  Input: لیست ایمیلمو بده
+2026-05-25 00:55:45,728 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:55:45,730 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 00:56:23,565 [INFO] KaziAI: 📱 Disconnected: client #1868845712048
+2026-05-25 00:56:30,417 [INFO] KaziAI: 📱 Connected: client #1868845533936 | Total: 2
+2026-05-25 00:56:32,705 [INFO] KaziAI: 📱 Connected: client #1868846638416 | Total: 3
+2026-05-25 00:58:42,375 [INFO] KaziAI: 📱 Disconnected: client #1868846638416
+2026-05-25 00:58:42,404 [INFO] KaziAI: 📱 Disconnected: client #1868845533936
+2026-05-25 00:58:47,906 [INFO] KaziAI: 📱 Connected: client #1868846784080 | Total: 2
+2026-05-25 00:58:50,608 [INFO] KaziAI: 📱 Connected: client #1868846857392 | Total: 3
+2026-05-25 00:58:51,139 [INFO] KaziAI: 📱 Connected: client #1868845967952 | Total: 4
+2026-05-25 01:02:17,240 [INFO] KaziAI: 📱 Disconnected: client #1868845967952
+2026-05-25 01:02:17,242 [INFO] KaziAI: 📱 Disconnected: client #1868845938256
+2026-05-25 01:02:17,243 [INFO] KaziAI: 📱 Disconnected: client #1868846784080
+2026-05-25 01:02:17,243 [INFO] KaziAI: 📱 Disconnected: client #1868846857392
+2026-05-25 01:02:31,610 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 01:02:31,611 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 01:02:31,611 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 01:02:31,614 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 01:02:34,178 [INFO] KaziAI: 📱 Connected: client #2586915950096 | Total: 1
+2026-05-25 01:02:34,834 [INFO] KaziAI: 📱 Connected: client #2586916192944 | Total: 2
+2026-05-25 01:02:35,383 [INFO] KaziAI: 📱 Connected: client #2586915617488 | Total: 3
+2026-05-25 01:02:35,524 [INFO] KaziAI: 📱 Connected: client #2586916018912 | Total: 4
+2026-05-25 01:02:54,984 [INFO] KaziAI: 🎙️  Input: gdsj hdldg, fni
+2026-05-25 01:02:55,608 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:02:55,649 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 01:03:07,391 [INFO] KaziAI: 🎙️  Input: لیست ایملو بده
+2026-05-25 01:03:07,693 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:03:07,694 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 01:03:17,611 [INFO] KaziAI: 📱 Disconnected: client #2586915617488
+2026-05-25 01:03:17,892 [INFO] KaziAI: 📱 Connected: client #2586917072208 | Total: 4
+2026-05-25 01:03:27,320 [INFO] KaziAI: 🎙️  Input: لیست ایمیلامو نشون بده
+2026-05-25 01:03:27,610 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:03:27,612 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 01:03:36,965 [INFO] KaziAI: 📱 Disconnected: client #2586916192944
+2026-05-25 01:03:36,967 [INFO] KaziAI: 📱 Disconnected: client #2586916018912
+2026-05-25 01:03:36,969 [INFO] KaziAI: 📱 Disconnected: client #2586915950096
+2026-05-25 01:03:37,264 [INFO] KaziAI: 📱 Connected: client #2586916252528 | Total: 2
+2026-05-25 01:03:46,322 [INFO] KaziAI: 🎙️  Input: لیست ایمیلامو نشون بده
+2026-05-25 01:03:46,540 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:03:46,542 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 01:03:54,610 [INFO] KaziAI: 🎙️  Input: ایمیلمو باز کن
+2026-05-25 01:03:54,934 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:03:54,936 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 01:04:02,822 [INFO] KaziAI: 🎙️  Input: ایمیل کاظم داد رحیمی رو باز کن
+2026-05-25 01:04:03,132 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:04:03,134 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=read_file
+2026-05-25 01:05:48,134 [INFO] KaziAI: 📱 Disconnected: client #2586916252528
+2026-05-25 01:05:48,143 [INFO] KaziAI: 📱 Disconnected: client #2586917072208
+2026-05-25 01:06:41,584 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 01:06:41,584 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 01:06:41,585 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 01:06:41,586 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 01:06:43,748 [INFO] KaziAI: 📱 Connected: client #2404854517264 | Total: 1
+2026-05-25 01:07:00,914 [INFO] KaziAI: 📱 Disconnected: client #2404854517264
+2026-05-25 01:07:01,201 [INFO] KaziAI: 📱 Connected: client #2404854760112 | Total: 1
+2026-05-25 01:07:10,534 [INFO] KaziAI: 🎙️  Input: لیست ایمیلامو باز کن
+2026-05-25 01:07:11,101 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:07:11,145 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 01:10:10,356 [INFO] KaziAI: 📱 Disconnected: client #2404854760112
+2026-05-25 01:10:22,516 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 01:10:22,516 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 01:10:22,516 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 01:10:22,518 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 01:10:28,463 [INFO] KaziAI: 📱 Connected: client #2016525930000 | Total: 1
+2026-05-25 01:10:34,237 [INFO] KaziAI: 📱 Disconnected: client #2016525930000
+2026-05-25 01:10:34,689 [INFO] KaziAI: 📱 Connected: client #2016526156464 | Total: 1
+2026-05-25 01:10:41,871 [INFO] KaziAI: 🎙️  Input: لیست ایمیلمو بده
+2026-05-25 01:10:42,580 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:10:42,616 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 01:10:52,703 [INFO] KaziAI: 🎙️  Input: بازش کن
+2026-05-25 01:10:53,032 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:10:53,035 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 01:10:58,549 [INFO] KaziAI: 📱 Connected: client #2016526397616 | Total: 2
+2026-05-25 01:11:03,027 [INFO] KaziAI: 🎙️  Input: ایمیلمو باز کن
+2026-05-25 01:11:03,319 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:11:03,320 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=get_unread
+2026-05-25 01:11:03,321 [ERROR] KaziAI: ❌ Execution error: EmailHandler.get_unread() takes from 1 to 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 154, in execute
+    data = self.email.get_unread(
+        params.get("account"), params.get("limit", 10)
+    )
+TypeError: EmailHandler.get_unread() takes from 1 to 2 positional arguments but 3 were given
+2026-05-25 01:11:06,060 [INFO] KaziAI: 📱 Connected: client #2016526791776 | Total: 3
+2026-05-25 01:11:13,729 [INFO] KaziAI: 📱 Disconnected: client #2016526791776
+2026-05-25 01:11:13,730 [INFO] KaziAI: 📱 Disconnected: client #2016526397616
+2026-05-25 01:11:14,045 [INFO] KaziAI: 📱 Connected: client #2016527166800 | Total: 2
+2026-05-25 01:11:20,355 [INFO] KaziAI: 🎙️  Input: ایمیلمو باز کن
+2026-05-25 01:11:20,654 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:11:20,657 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 01:11:35,226 [INFO] KaziAI: 🎙️  Input: همین ایمیلی که برام بالا آوردی رو بازش کن
+2026-05-25 01:11:35,476 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:11:35,478 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=read_file
+2026-05-25 01:12:04,270 [INFO] KaziAI: 🎙️  Input: هنوز تو صفحه نمی‌بینمش بیارش تو صفحه
+2026-05-25 01:12:04,505 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:12:04,507 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:12:32,933 [INFO] KaziAI: 🎙️  Input: ایمیلمو باز کن بیارش تو صفحه
+2026-05-25 01:12:33,170 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:12:33,172 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:12:49,331 [INFO] KaziAI: 🎙️  Input: واتساپمو باز کن
+2026-05-25 01:12:49,558 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:12:49,560 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:13:27,125 [INFO] KaziAI: 🎙️  Input: ایمیلمو باز کن
+2026-05-25 01:13:27,502 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:13:27,504 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 01:13:54,305 [INFO] KaziAI: 🎙️  Input: همین ایمیلی که اوردی واسمو میخوام بازش کنی
+2026-05-25 01:13:54,585 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:13:54,587 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=read_file
+2026-05-25 01:14:53,088 [INFO] KaziAI: 🎙️  Input: قسمت دانلود سیستمو باز کن
+2026-05-25 01:14:53,636 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:14:53,637 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:15:02,389 [INFO] KaziAI: 🎙️  Input: برو فولدر دانلود
+2026-05-25 01:15:02,647 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:15:02,648 [INFO] KaziAI.Brain: 🧠 Parsed: intent=file action=list_dir
+2026-05-25 01:15:24,633 [INFO] KaziAI: 🎙️  Input: فولدر دانلود باز کن
+2026-05-25 01:15:24,934 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:15:24,936 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:15:41,543 [INFO] KaziAI: 🎙️  Input: درایو سی رو باز کن
+2026-05-25 01:15:41,844 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:15:41,845 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:17:11,665 [INFO] KaziAI: 🎙️  Input: show my unread emails
+2026-05-25 01:17:11,988 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:17:12,005 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=get_unread
+2026-05-25 01:17:12,008 [ERROR] KaziAI: ❌ Execution error: EmailHandler.get_unread() takes from 1 to 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 154, in execute
+    data = self.email.get_unread(
+        params.get("account"), params.get("limit", 10)
+    )
+TypeError: EmailHandler.get_unread() takes from 1 to 2 positional arguments but 3 were given
+2026-05-25 01:17:42,911 [INFO] KaziAI: 📱 Disconnected: client #2016527166800
+2026-05-25 01:17:43,137 [INFO] KaziAI: 🎙️  Input: ایمیل‌های خوانده نشده‌ام را نشان بده
+2026-05-25 01:17:43,459 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:17:43,462 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=get_unread
+2026-05-25 01:17:43,464 [ERROR] KaziAI: ❌ Execution error: EmailHandler.get_unread() takes from 1 to 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 154, in execute
+    data = self.email.get_unread(
+        params.get("account"), params.get("limit", 10)
+    )
+TypeError: EmailHandler.get_unread() takes from 1 to 2 positional arguments but 3 were given
+2026-05-25 01:18:24,187 [INFO] KaziAI: 📱 Connected: client #2016527788912 | Total: 2
+2026-05-25 01:18:27,684 [INFO] KaziAI: 📱 Connected: client #2016528214384 | Total: 3
+2026-05-25 01:18:34,909 [INFO] KaziAI: 📱 Disconnected: client #2016528214384
+2026-05-25 01:18:34,919 [INFO] KaziAI: 📱 Disconnected: client #2016527788912
+2026-05-25 01:19:14,376 [INFO] KaziAI: 📱 Disconnected: client #2016526156464
+2026-05-25 01:19:33,432 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 01:19:33,432 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 01:19:33,432 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 01:19:33,434 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 01:19:36,552 [INFO] KaziAI: 📱 Connected: client #1814795766992 | Total: 1
+2026-05-25 01:19:54,608 [INFO] KaziAI: 📱 Connected: client #1814795994080 | Total: 2
+2026-05-25 01:19:56,533 [INFO] KaziAI: 📱 Disconnected: client #1814795994080
+2026-05-25 01:19:56,811 [INFO] KaziAI: 📱 Connected: client #1814795368880 | Total: 2
+2026-05-25 01:20:01,571 [INFO] KaziAI: 🎙️  Input: ایمیلمو باز کن
+2026-05-25 01:20:02,025 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:20:02,037 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=list_accounts
+2026-05-25 01:20:15,480 [INFO] KaziAI: 🎙️  Input: همین ایمیلی که بهم نشون دادی یه دونه بیشتر نیست که دیگه همینو باز کن
+2026-05-25 01:20:15,919 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:20:15,921 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=read_file
+2026-05-25 01:20:37,844 [INFO] KaziAI: 📱 Disconnected: client #1814795766992
+2026-05-25 01:20:38,128 [INFO] KaziAI: 📱 Connected: client #1814795831504 | Total: 2
+2026-05-25 01:20:42,706 [INFO] KaziAI: 🎙️  Input: ایمیل‌های خوانده نشده‌ام را نشان بده
+2026-05-25 01:20:42,939 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:20:42,940 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=get_unread
+2026-05-25 01:21:29,364 [INFO] KaziAI: 🎙️  Input: ایمیلو باز کن برو قسمت ارسال
+2026-05-25 01:21:29,590 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:21:29,593 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=send
+2026-05-25 01:21:29,594 [ERROR] KaziAI: ❌ Execution error: EmailHandler.send_email() takes 2 positional arguments but 5 were given
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 160, in execute
+    data = self.email.send_email(
+        params.get("to", ""),
+    ...<2 lines>...
+        params.get("account"),
+    )
+TypeError: EmailHandler.send_email() takes 2 positional arguments but 5 were given
+2026-05-25 01:22:08,328 [INFO] KaziAI: 📱 Disconnected: client #1814795368880
+2026-05-25 01:23:06,896 [INFO] KaziAI: 📱 Disconnected: client #1814795831504
+2026-05-25 01:23:28,395 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 01:23:28,396 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 01:23:28,396 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 01:23:28,398 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 01:23:29,237 [INFO] KaziAI: 📱 Connected: client #1631872404688 | Total: 1
+2026-05-25 01:23:37,853 [INFO] KaziAI: 📱 Connected: client #1631872648464 | Total: 2
+2026-05-25 01:23:39,481 [INFO] KaziAI: 📱 Disconnected: client #1631872648464
+2026-05-25 01:23:39,745 [INFO] KaziAI: 📱 Connected: client #1631872007152 | Total: 2
+2026-05-25 01:23:51,837 [INFO] KaziAI: 🎙️  Input: ایمیل‌های خوانده نشدن را نشون بده
+2026-05-25 01:23:52,201 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:23:52,218 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=get_unread
+2026-05-25 01:24:10,438 [INFO] KaziAI: 🎙️  Input: حالا برو قسمت ارسال ایمیل
+2026-05-25 01:24:10,820 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:24:10,822 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=send
+2026-05-25 01:24:29,805 [INFO] KaziAI: 🎙️  Input: فقط بازش کن نمی‌خوام چیزی بفرستم
+2026-05-25 01:24:30,102 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:24:30,104 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:25:16,328 [INFO] KaziAI: 🎙️  Input: ایمیلمو باز کن برو قسمت ارسال منتظر بمون
+2026-05-25 01:25:16,666 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:25:16,668 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=send
+2026-05-25 01:25:35,287 [INFO] KaziAI: 🎙️  Input: فقظ بازش کن
+2026-05-25 01:25:35,548 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:25:35,550 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:26:31,078 [INFO] KaziAI: 🎙️  Input: توش یه سالاری سرتیقیکت بنویس ارسالش کن به kazi.r9008@gmail.com
+2026-05-25 01:26:31,371 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:26:31,374 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=send
+2026-05-25 01:26:35,905 [INFO] KaziAI: 📱 Disconnected: client #1631872007152
+2026-05-25 01:26:46,348 [INFO] KaziAI: 📱 Connected: client #1631872471920 | Total: 2
+2026-05-25 01:26:46,918 [INFO] KaziAI: 📱 Connected: client #1631873609552 | Total: 3
+2026-05-25 01:26:58,794 [INFO] KaziAI: 📱 Disconnected: client #1631873609552
+2026-05-25 01:26:58,798 [INFO] KaziAI: 📱 Disconnected: client #1631872471920
+2026-05-25 01:27:35,589 [INFO] KaziAI: 📱 Connected: client #1631874291168 | Total: 2
+2026-05-25 01:27:36,246 [INFO] KaziAI: 📱 Connected: client #1631873694448 | Total: 3
+2026-05-25 01:27:36,821 [INFO] KaziAI: 📱 Connected: client #1631872918032 | Total: 4
+2026-05-25 01:27:46,782 [INFO] KaziAI: 🎙️  Input: ببین می‌خوام برام یک سالاری سرتیفیکیت کامل بنویسی
+2026-05-25 01:27:47,393 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:27:47,394 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=clarify
+2026-05-25 01:28:08,851 [INFO] KaziAI: 🎙️  Input: آره حقوقم ۲۰۰۰ درهمه و می‌خوام همینو به انگلیسی بنویسی ارسالش کنی به کازی داد آر ۹۸ از جیمیل.com
+2026-05-25 01:28:09,171 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:28:09,173 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=send
+2026-05-25 01:28:27,856 [INFO] KaziAI: 📱 Disconnected: client #1631872918032
+2026-05-25 01:28:27,857 [INFO] KaziAI: 📱 Disconnected: client #1631874291168
+2026-05-25 01:28:27,859 [INFO] KaziAI: 📱 Disconnected: client #1631873694448
+2026-05-25 01:29:14,096 [INFO] KaziAI: 📱 Connected: client #1631872713136 | Total: 2
+2026-05-25 01:29:14,696 [INFO] KaziAI: 📱 Connected: client #1631874029744 | Total: 3
+2026-05-25 01:29:15,292 [INFO] KaziAI: 📱 Connected: client #1631873882816 | Total: 4
+2026-05-25 01:29:15,906 [INFO] KaziAI: 📱 Connected: client #1631873883392 | Total: 5
+2026-05-25 01:29:34,609 [INFO] KaziAI: 🎙️  Input: واتساپمو باز کن
+2026-05-25 01:29:34,852 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:29:34,853 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:29:51,876 [INFO] KaziAI: 🎙️  Input: واتساپ رو باز کن به کازی سلام بده
+2026-05-25 01:29:52,173 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:29:52,175 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:30:37,521 [INFO] KaziAI: 📱 Disconnected: client #1631874029744
+2026-05-25 01:30:37,524 [INFO] KaziAI: 📱 Disconnected: client #1631873883392
+2026-05-25 01:30:37,527 [INFO] KaziAI: 📱 Disconnected: client #1631873882816
+2026-05-25 01:30:37,560 [INFO] KaziAI: 📱 Disconnected: client #1631872713136
+2026-05-25 01:32:31,801 [INFO] KaziAI: 📱 Connected: client #1631873882960 | Total: 2
+2026-05-25 01:32:31,916 [INFO] KaziAI: 📱 Connected: client #1631873880800 | Total: 3
+2026-05-25 01:32:32,457 [INFO] KaziAI: 📱 Connected: client #1631873880368 | Total: 4
+2026-05-25 01:32:32,676 [INFO] KaziAI: 📱 Disconnected: client #1631873882960
+2026-05-25 01:32:32,678 [INFO] KaziAI: 📱 Disconnected: client #1631873880800
+2026-05-25 01:32:32,680 [INFO] KaziAI: 📱 Disconnected: client #1631873880368
+2026-05-25 01:35:08,552 [INFO] KaziAI: 📱 Connected: client #1631873880800 | Total: 2
+2026-05-25 01:35:13,570 [INFO] KaziAI: 📱 Connected: client #1631873881232 | Total: 3
+2026-05-25 01:35:13,705 [INFO] KaziAI: 📱 Connected: client #1631873881664 | Total: 4
+2026-05-25 01:35:14,266 [INFO] KaziAI: 📱 Connected: client #1631873883824 | Total: 5
+2026-05-25 01:35:14,803 [INFO] KaziAI: 📱 Connected: client #1631873884400 | Total: 6
+2026-05-25 01:35:15,845 [INFO] KaziAI: 📱 Connected: client #1631873885264 | Total: 7
+2026-05-25 01:37:33,786 [INFO] KaziAI: 📱 Disconnected: client #1631873880800
+2026-05-25 01:37:33,787 [INFO] KaziAI: 📱 Disconnected: client #1631873881232
+2026-05-25 01:37:33,787 [INFO] KaziAI: 📱 Disconnected: client #1631872404688
+2026-05-25 01:37:33,788 [INFO] KaziAI: 📱 Disconnected: client #1631873881664
+2026-05-25 01:37:33,789 [INFO] KaziAI: 📱 Disconnected: client #1631873883824
+2026-05-25 01:37:33,789 [INFO] KaziAI: 📱 Disconnected: client #1631873884400
+2026-05-25 01:37:33,789 [INFO] KaziAI: 📱 Disconnected: client #1631873885264
+2026-05-25 01:42:41,879 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 01:42:41,881 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 01:42:41,881 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 01:42:41,883 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 01:42:41,949 [INFO] KaziAI: 📱 Connected: client #1438092610768 | Total: 1
+2026-05-25 01:43:00,910 [INFO] KaziAI: 🎙️  Input: واتساپو باز کن
+2026-05-25 01:43:01,430 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:43:01,484 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:47:26,757 [INFO] KaziAI: 🎙️  Input: فایل body&mind رو باز کن بعدش فولدر 2026 رو باز کن بعدش فایل april  رو با واتساپ بفرست به شماره 0552069008
+2026-05-25 01:47:27,582 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:47:27,623 [WARNING] KaziAI.Brain: ⚠️ JSON parse failed: Extra data: line 2 column 1 (char 146) | raw: {"intent":"file","action":"read_file","params":{"path":"C:\\Users\\%USERNAME%\\body&mind"},"lang":"fa","reply":"فایل body&mind رو باز میکنم..."} 
+{"intent":"file","action":"list_dir","params":{"path":
+2026-05-25 01:51:06,591 [INFO] KaziAI: 📱 Disconnected: client #1438092610768
+2026-05-25 01:51:16,034 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 01:51:16,035 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 01:51:16,036 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 01:51:16,038 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 01:51:17,904 [INFO] KaziAI: 📱 Connected: client #2632206765264 | Total: 1
+2026-05-25 01:51:37,812 [INFO] KaziAI: 🎙️  Input: واتساپو باز کن
+2026-05-25 01:51:38,327 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:51:38,348 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:51:38,349 [INFO] KaziAI.System: Opening app: whatsapp
+2026-05-25 01:51:38,360 [WARNING] KaziAI.System: cmd failed: name 'time' is not defined
+2026-05-25 01:53:35,034 [INFO] KaziAI: 🎙️  Input: واتساپ رو باز کن , از تو فایدل  body&mind   رو بفرست به شماره 0552069008
+2026-05-25 01:53:35,318 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:53:35,325 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:53:35,328 [INFO] KaziAI.System: Opening app: whatsapp
+2026-05-25 01:53:35,340 [WARNING] KaziAI.System: cmd failed: name 'time' is not defined
+2026-05-25 01:57:03,244 [INFO] KaziAI: 📱 Disconnected: client #2632206765264
+2026-05-25 01:57:10,370 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 01:57:10,371 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 01:57:10,371 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 01:57:10,374 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 01:57:14,286 [INFO] KaziAI: 📱 Connected: client #2489043176656 | Total: 1
+2026-05-25 01:57:15,380 [INFO] KaziAI: 📱 Connected: client #2489043371584 | Total: 2
+2026-05-25 01:57:38,382 [INFO] KaziAI: 🎙️  Input: واتساپو باز کن به شماره 0552069008 بگو خیلی نامردی
+2026-05-25 01:57:39,212 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:57:39,235 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:57:39,236 [INFO] KaziAI.System: Opening app: whatsapp
+2026-05-25 01:58:11,725 [INFO] KaziAI: 🎙️  Input: پام بفرست به  kazi
+2026-05-25 01:58:11,974 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:58:11,977 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=greeting
+2026-05-25 01:58:41,440 [INFO] KaziAI: 🎙️  Input: تو واتساپ کاظی رو باز کن
+2026-05-25 01:58:41,693 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:58:41,695 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 01:58:41,697 [INFO] KaziAI.System: Opening app: whatsapp
+2026-05-25 01:58:59,547 [INFO] KaziAI: 🎙️  Input: بهش سلام بده
+2026-05-25 01:58:59,825 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:58:59,828 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=greeting
+2026-05-25 01:59:12,238 [INFO] KaziAI: 🎙️  Input: به کاظی تو واتساپ سلام بده
+2026-05-25 01:59:12,500 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:59:12,503 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=greeting
+2026-05-25 01:59:46,874 [INFO] KaziAI: 🎙️  Input: تو واتساپ به شماره +989179790848 بگو واتساپو چک کن
+2026-05-25 01:59:47,560 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 01:59:47,562 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=clarify
+2026-05-25 02:00:04,613 [INFO] KaziAI: 🎙️  Input: هم باز کن هم پیام بفرست
+2026-05-25 02:00:05,407 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:00:05,409 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 02:00:18,349 [INFO] KaziAI: 🎙️  Input: اره پیام بفرست
+2026-05-25 02:00:18,993 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:00:18,997 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=send
+2026-05-25 02:00:42,584 [INFO] KaziAI: 🎙️  Input: تو واتساپ به +989179790848 پیام بفرست
+2026-05-25 02:00:42,891 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:00:42,893 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=run_cmd
+2026-05-25 02:01:33,337 [INFO] KaziAI: 🎙️  Input: الان این پیامو بفرست واسش:خیلی دوست دارم
+2026-05-25 02:01:33,680 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:01:33,682 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=send
+2026-05-25 02:07:32,416 [INFO] KaziAI: 📱 Connected: client #2489043598320 | Total: 3
+2026-05-25 02:07:37,342 [INFO] KaziAI: 📱 Connected: client #2489044071248 | Total: 4
+2026-05-25 02:07:37,856 [INFO] KaziAI: 📱 Connected: client #2489045047120 | Total: 5
+2026-05-25 02:07:38,364 [INFO] KaziAI: 📱 Connected: client #2489045020944 | Total: 6
+2026-05-25 02:07:38,937 [INFO] KaziAI: 📱 Connected: client #2489044751472 | Total: 7
+2026-05-25 02:07:39,454 [INFO] KaziAI: 📱 Connected: client #2489043689040 | Total: 8
+2026-05-25 02:07:39,957 [INFO] KaziAI: 📱 Connected: client #2489045088608 | Total: 9
+2026-05-25 02:07:41,005 [INFO] KaziAI: 📱 Disconnected: client #2489043598320
+2026-05-25 02:07:41,009 [INFO] KaziAI: 📱 Disconnected: client #2489044071248
+2026-05-25 02:07:41,011 [INFO] KaziAI: 📱 Disconnected: client #2489045020944
+2026-05-25 02:07:41,013 [INFO] KaziAI: 📱 Disconnected: client #2489045047120
+2026-05-25 02:07:41,116 [INFO] KaziAI: 📱 Disconnected: client #2489044751472
+2026-05-25 02:07:41,117 [INFO] KaziAI: 📱 Disconnected: client #2489045088608
+2026-05-25 02:07:41,118 [INFO] KaziAI: 📱 Disconnected: client #2489043689040
+2026-05-25 02:07:41,289 [INFO] KaziAI: 📱 Connected: client #2489044715952 | Total: 3
+2026-05-25 02:07:50,075 [INFO] KaziAI: 📱 Connected: client #2489044667856 | Total: 4
+2026-05-25 02:07:50,367 [INFO] KaziAI: 📱 Disconnected: client #2489044667856
+2026-05-25 02:08:03,055 [INFO] KaziAI: 📱 Disconnected: client #2489044715952
+2026-05-25 02:08:03,411 [INFO] KaziAI: 📱 Connected: client #2489044670160 | Total: 3
+2026-05-25 02:08:43,098 [INFO] KaziAI: 🎙️  Input: سایت امازون رو واسم باز کن
+2026-05-25 02:08:43,545 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:08:43,561 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_url
+2026-05-25 02:09:38,755 [INFO] KaziAI: 🎙️  Input: یه عینک مارکدار با قیمت ارزون رو واسم پیدا کن تو امازن بزارش تو سبد خرید
+2026-05-25 02:09:39,086 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:09:39,089 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_url
+2026-05-25 02:11:02,392 [INFO] KaziAI: 📱 Disconnected: client #2489044670160
+2026-05-25 02:14:36,725 [INFO] KaziAI: 📱 Disconnected: client #2489043176656
+2026-05-25 02:14:36,748 [INFO] KaziAI: 📱 Disconnected: client #2489043371584
+2026-05-25 02:15:27,761 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 02:15:27,763 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 02:15:27,763 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 02:15:27,767 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 02:15:32,107 [INFO] KaziAI: 📱 Connected: client #3160474619728 | Total: 1
+2026-05-25 02:15:32,846 [INFO] KaziAI: 📱 Connected: client #3160474862864 | Total: 2
+2026-05-25 02:16:21,520 [INFO] KaziAI: 🎙️  Input: سایت امازون رو باز کن یه عینک امازون چویس رو تو سبد کالا اضافه کن
+2026-05-25 02:16:22,088 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:16:22,116 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_url
+2026-05-25 02:17:18,307 [INFO] KaziAI: 🎙️  Input: حالا یه عینک امازون چویس رو تو سبد کالا اضافه کن
+2026-05-25 02:17:18,814 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:17:18,816 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=ask_for_clarification
+2026-05-25 02:17:44,402 [INFO] KaziAI: 🎙️  Input: خودت یکیو انتخاب کن
+2026-05-25 02:17:44,713 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:17:44,715 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=greeting
+2026-05-25 02:33:14,933 [INFO] KaziAI: 🎙️  Input: واتساپو باز کن
+2026-05-25 02:33:15,304 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:33:15,314 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 02:33:15,320 [INFO] KaziAI.System: Opening app: whatsapp
+2026-05-25 02:33:32,732 [INFO] KaziAI: 🎙️  Input: به کازی تو واتساپ پیام بده
+2026-05-25 02:33:33,140 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:33:33,144 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=send
+2026-05-25 02:33:34,940 [ERROR] KaziAI.Email: SMTP error: {'whatsapp@...': (553, b'5.1.3 The recipient address <whatsapp@...> is not a valid RFC 5321 address.\n5.1.3 For more information, go to\n5.1.3  https://support.google.com/a/answer/3221692 and review RFC 5321\n5.1.3 specifications. 5b1f17b1804b1-49044f2bad3sm219126785e9.0 - gsmtp')}
+2026-05-25 02:34:06,273 [INFO] KaziAI: 🎙️  Input: بله باز کن
+2026-05-25 02:34:06,535 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:34:06,538 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 02:34:06,540 [INFO] KaziAI.System: Opening app: explorer
+2026-05-25 02:34:53,663 [INFO] KaziAI: 🎙️  Input: به شماره +989179790848 تو واتساپ میخوام پیام بدم
+2026-05-25 02:34:53,916 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:34:53,918 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 02:34:53,918 [INFO] KaziAI.System: Opening app: whatsapp
+2026-05-25 02:35:09,715 [INFO] KaziAI: 🎙️  Input: بهش بگو سلام
+2026-05-25 02:35:09,997 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:35:10,001 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 02:35:19,798 [INFO] KaziAI: 📱 Disconnected: client #3160474619728
+2026-05-25 02:35:19,800 [INFO] KaziAI: 📱 Disconnected: client #3160474862864
+2026-05-25 02:35:20,113 [INFO] KaziAI: 📱 Connected: client #3160474268400 | Total: 1
+2026-05-25 02:35:53,383 [INFO] KaziAI: 🎙️  Input: تو واتساپ به 9790848 میخوام پیام بدم منتظر پیامم بمون
+2026-05-25 02:35:53,755 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:35:53,759 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=clarify
+2026-05-25 02:36:14,220 [INFO] KaziAI: 🎙️  Input: از قردا زود بیا سر کار
+2026-05-25 02:36:14,555 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:36:14,557 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 02:36:43,038 [INFO] KaziAI: 🎙️  Input: میخوای به شماره 9790848 از طریق واتساپ پیام بفرستی؟ لطفا متن پیامتو به من بگو برای این بود
+2026-05-25 02:36:43,360 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:36:43,364 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=clarify
+2026-05-25 02:37:13,927 [INFO] KaziAI: 🎙️  Input: متنش اینه:بهش بگو دوست دارم
+2026-05-25 02:37:14,215 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:37:14,217 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=none
+2026-05-25 02:37:28,708 [INFO] KaziAI: 🎙️  Input: تو واتساپ به 9790848 بگو
+2026-05-25 02:37:29,118 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:37:29,123 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=send_message
+2026-05-25 02:37:40,752 [INFO] KaziAI: 🎙️  Input: دوست دارم
+2026-05-25 02:37:41,140 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:37:41,143 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 02:38:27,094 [INFO] KaziAI: 🎙️  Input: چطوری میتونی پیاممو تو واتساپ برای یکی بفرستی؟؟؟
+2026-05-25 02:38:27,526 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:38:27,528 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=clarify
+2026-05-25 02:39:13,569 [INFO] KaziAI: 🎙️  Input: خب اول واتساپو باز کن بعدش شماره رو از بخواه بعدش ازم بپرس پیامم چیه
+2026-05-25 02:39:13,838 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:39:13,839 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 02:39:13,841 [INFO] KaziAI.System: Opening app: whatsapp
+2026-05-25 02:39:39,622 [INFO] KaziAI: 🎙️  Input: شمارش +989179790848 هست
+2026-05-25 02:39:39,937 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:39:39,940 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=clarify
+2026-05-25 02:39:51,381 [INFO] KaziAI: 🎙️  Input: پیام بفرستم بهش
+2026-05-25 02:39:51,774 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:39:51,775 [INFO] KaziAI.Brain: 🧠 Parsed: intent=email action=send
+2026-05-25 02:41:35,210 [INFO] KaziAI: 🎙️  Input: فولدر  body&mind  رو تو واتساپ بفرسا برای 00989179790848
+2026-05-25 02:41:35,529 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:41:35,531 [INFO] KaziAI.Brain: 🧠 Parsed: intent=file action=copy
+2026-05-25 02:42:43,754 [INFO] KaziAI: 🎙️  Input: اگه کپی کردی واتساپو باز کن بعدش ارسال کن به +989179790848
+2026-05-25 02:42:43,990 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:42:43,992 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 02:42:43,993 [INFO] KaziAI.System: Opening app: whatsapp
+2026-05-25 02:43:28,110 [INFO] KaziAI: 🎙️  Input: حالا فایلی که کپی کردی از واتساپ بفرست برای +989179790848
+2026-05-25 02:43:28,483 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:43:28,489 [INFO] KaziAI.Brain: 🧠 Parsed: intent=file action=send
+2026-05-25 02:44:57,104 [INFO] KaziAI: 🎙️  Input: هنوز ارسال نشده فایل
+2026-05-25 02:44:57,517 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:44:57,539 [INFO] KaziAI.Brain: 🧠 Parsed: intent=file action=search
+2026-05-25 02:44:57,895 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:45:17,880 [INFO] KaziAI: 🎙️  Input: تو دسکتاپه
+2026-05-25 02:45:18,376 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:45:18,378 [INFO] KaziAI.Brain: 🧠 Parsed: intent=file action=list_dir
+2026-05-25 02:45:25,605 [INFO] KaziAI: 🎙️  Input: بده
+2026-05-25 02:45:25,873 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:45:25,876 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 02:45:48,993 [INFO] KaziAI: 🎙️  Input: body&mind  رو باز کن
+2026-05-25 02:45:49,447 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:45:49,448 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 02:45:49,450 [INFO] KaziAI.System: Opening app: body&mind
+2026-05-25 02:47:03,147 [INFO] KaziAI: 🎙️  Input: فولدر  Body&Mind تو دسکتاپه بازش کن
+2026-05-25 02:47:03,433 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:47:03,440 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 02:47:03,443 [INFO] KaziAI.System: Opening app: explorer
+2026-05-25 02:47:57,041 [INFO] KaziAI: 🎙️  Input: desktop  رو باز کن
+2026-05-25 02:47:57,385 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 02:47:57,389 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 02:47:57,390 [INFO] KaziAI.System: Opening app: explorer
+2026-05-25 03:23:38,758 [INFO] KaziAI: 📱 Disconnected: client #3160474268400
+2026-05-25 03:37:54,198 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 03:37:54,200 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 03:37:54,200 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 03:37:54,203 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 03:38:12,351 [INFO] KaziAI: 📱 Connected: client #1401260625744 | Total: 1
+2026-05-25 03:38:26,699 [INFO] KaziAI: 🎙️  Input: body&mind  رو باز کن
+2026-05-25 03:38:27,246 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 03:38:27,289 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 03:38:27,291 [INFO] KaziAI.System: Opening app: body&mind
+2026-05-25 03:38:27,292 [WARNING] KaziAI.System: Folder path does not exist: C:\KaziAI\body&mind
+2026-05-25 03:38:59,590 [INFO] KaziAI: 🎙️  Input: دسکتاپ رو باز کن
+2026-05-25 03:38:59,904 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 03:38:59,906 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 03:38:59,907 [INFO] KaziAI.System: Opening app: explorer
+2026-05-25 03:39:32,828 [INFO] KaziAI: 🎙️  Input: Desktop باز کن
+2026-05-25 03:39:33,172 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 03:39:33,173 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 03:39:33,174 [INFO] KaziAI.System: Opening app: explorer
+2026-05-25 03:43:42,430 [INFO] KaziAI: 📱 Disconnected: client #1401260625744
+2026-05-25 03:43:52,970 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 03:43:52,971 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 03:43:52,971 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 03:43:52,973 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 03:43:54,802 [INFO] KaziAI: 📱 Connected: client #2530019135312 | Total: 1
+2026-05-25 03:44:13,986 [INFO] KaziAI: 🎙️  Input: دسکتاپ باز کن
+2026-05-25 03:44:14,401 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 03:44:14,405 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99412, Requested 1415. Please try again in 11m54.528s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 03:44:36,133 [INFO] KaziAI: 🎙️  Input: desktop  رو باز کن
+2026-05-25 03:44:36,208 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 03:44:36,210 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99387, Requested 1414. Please try again in 11m32.064s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 03:45:52,282 [INFO] KaziAI: 🎙️  Input: Desktop
+2026-05-25 03:45:52,375 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 03:45:52,376 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99299, Requested 1410. Please try again in 10m12.576s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 03:46:15,457 [INFO] KaziAI: 🎙️  Input: واتساپ رو باز کن
+2026-05-25 03:46:15,540 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 03:46:15,542 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99272, Requested 1415. Please try again in 9m53.568s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 03:46:45,903 [INFO] KaziAI: 📱 Disconnected: client #2530019135312
+2026-05-25 03:47:03,135 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 03:47:03,136 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 03:47:03,136 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 03:47:03,138 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 03:47:03,913 [INFO] KaziAI: 📱 Connected: client #1834170273616 | Total: 1
+2026-05-25 03:47:07,228 [INFO] KaziAI: 📱 Disconnected: client #1834170273616
+2026-05-25 03:47:07,515 [INFO] KaziAI: 📱 Connected: client #1834170534048 | Total: 1
+2026-05-25 03:47:22,886 [INFO] KaziAI: 🎙️  Input: واتساپ رو باز کن
+2026-05-25 03:47:23,220 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 03:47:23,221 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99193, Requested 1415. Please try again in 8m45.312s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 03:49:09,777 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-25 03:49:09,904 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 03:49:09,908 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99070, Requested 1410. Please try again in 6m54.72s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 04:00:10,625 [INFO] KaziAI: 📱 Disconnected: client #1834170534048
+2026-05-25 04:00:18,577 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 04:00:18,577 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 04:00:18,578 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 04:00:18,581 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 04:02:16,350 [INFO] KaziAI: 📱 Connected: client #1582085984080 | Total: 1
+2026-05-25 04:02:16,933 [INFO] KaziAI: 🎙️  Input: امم
+2026-05-25 04:02:17,801 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 04:02:17,836 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 04:02:38,919 [INFO] KaziAI: 🎙️  Input: دسکتاپ رو باز کن
+2026-05-25 04:02:39,028 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 04:02:39,032 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99577, Requested 1416. Please try again in 14m17.952s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 04:02:51,238 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-25 04:02:51,340 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 04:02:51,341 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99563, Requested 1410. Please try again in 14m0.672s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 04:02:58,352 [INFO] KaziAI: 📱 Disconnected: client #1582085984080
+2026-05-25 04:02:58,777 [INFO] KaziAI: 📱 Connected: client #1582086226608 | Total: 1
+2026-05-25 04:24:55,560 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 04:24:55,562 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 04:24:55,562 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 04:24:55,564 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 04:25:00,288 [INFO] KaziAI: 📱 Connected: client #2278915068048 | Total: 1
+2026-05-25 04:25:15,195 [INFO] KaziAI: 🎙️  Input: دسکتاپ باز شه
+2026-05-25 04:25:15,833 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 04:25:15,854 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 04:25:15,857 [INFO] KaziAI.System: Opening app: explorer
+2026-05-25 04:25:57,889 [INFO] KaziAI: 🎙️  Input: body&mind باز شه
+2026-05-25 04:25:57,987 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 04:25:57,991 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99419, Requested 1414. Please try again in 11m59.712s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 04:26:19,513 [INFO] KaziAI: 🎙️  Input: ایمیل باز شه
+2026-05-25 04:26:19,615 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 04:26:19,616 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99394, Requested 1413. Please try again in 11m37.248s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 04:31:17,632 [INFO] KaziAI: 📱 Disconnected: client #2278915068048
+2026-05-25 04:31:34,941 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 04:31:34,942 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 04:31:34,942 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 04:31:34,945 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 04:31:35,590 [INFO] KaziAI: 📱 Connected: client #2027511598928 | Total: 1
+2026-05-25 04:31:56,934 [INFO] KaziAI: 🎙️  Input: امازون رو باز کن
+2026-05-25 04:31:57,339 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-25 04:31:57,343 [ERROR] KaziAI.Brain: ❌ AI error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ks8yc9h3ft8r1m7wwvp7s30b` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99003, Requested 1415. Please try again in 6m1.152s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-05-25 04:32:37,352 [INFO] KaziAI: 📱 Disconnected: client #2027511598928
+2026-05-25 05:21:30,400 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 05:21:30,402 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 05:21:30,402 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 05:21:30,433 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 05:30:37,192 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 05:30:37,195 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 05:30:37,195 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 05:30:37,224 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 05:36:36,630 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 05:36:36,633 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 05:36:36,634 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 05:36:36,660 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 05:43:06,517 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 05:43:06,522 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 05:43:06,522 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 05:43:06,587 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 05:58:30,350 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 05:58:30,353 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 05:58:30,353 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 05:58:30,383 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 05:58:51,638 [INFO] KaziAI: 📱 Connected: client #2037345906320 | Total: 1
+2026-05-25 06:00:47,460 [ERROR] KaziAI: ❌ WS error #2037345906320: 'CommandExecutor' object has no attribute 'execute'
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 424, in ws_endpoint
+    result = await executor.execute(text)
+                   ^^^^^^^^^^^^^^^^
+AttributeError: 'CommandExecutor' object has no attribute 'execute'
+2026-05-25 06:00:52,734 [INFO] KaziAI: 📱 Connected: client #2037346568352 | Total: 1
+2026-05-25 06:01:09,748 [ERROR] KaziAI: ❌ WS error #2037346568352: 'CommandExecutor' object has no attribute 'execute'
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 424, in ws_endpoint
+    result = await executor.execute(text)
+                   ^^^^^^^^^^^^^^^^
+AttributeError: 'CommandExecutor' object has no attribute 'execute'
+2026-05-25 06:01:14,982 [INFO] KaziAI: 📱 Connected: client #2037346247472 | Total: 1
+2026-05-25 06:02:30,916 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 06:02:30,920 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 06:02:30,921 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 06:03:50,412 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 06:03:50,413 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 06:03:50,413 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 06:03:50,430 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 06:11:02,866 [INFO] KaziAI: 📱 Connected: client #2037346751888 | Total: 2
+2026-05-25 06:11:51,983 [ERROR] KaziAI: ❌ WS error #2037346247472: 'CommandExecutor' object has no attribute 'execute'
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 424, in ws_endpoint
+    result = await executor.execute(text)
+                   ^^^^^^^^^^^^^^^^
+AttributeError: 'CommandExecutor' object has no attribute 'execute'
+2026-05-25 06:11:57,223 [INFO] KaziAI: 📱 Connected: client #2037346511440 | Total: 2
+2026-05-25 06:13:07,667 [INFO] KaziAI: 📱 Disconnected: client #2037346751888
+2026-05-25 06:26:35,557 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 06:26:35,558 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 06:26:35,895 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 06:26:35,895 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 06:26:35,896 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 06:26:35,925 [INFO] KaziAI: 🚀 Kazi AI starting on 192.168.0.73:8765
+2026-05-25 15:47:07,106 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 15:47:07,108 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 15:47:07,517 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 15:47:07,518 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 15:47:07,518 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 15:47:07,549 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 15:50:15,759 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 15:50:15,760 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 15:50:16,150 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 15:50:16,150 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 15:50:16,150 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 15:50:16,179 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 15:52:11,130 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 15:52:11,130 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 15:52:11,537 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 15:52:11,543 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 15:52:11,544 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 15:54:40,569 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 15:54:40,570 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 15:54:40,919 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 15:54:40,919 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 15:54:40,930 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 15:54:40,974 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 15:57:10,738 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 15:57:10,738 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 15:57:11,065 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 15:57:11,066 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 15:57:11,066 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 15:57:11,086 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 16:03:06,775 [INFO] KaziAI: 📱 Connected: client #1772196687184 | Total: 1
+2026-05-25 16:03:20,280 [ERROR] KaziAI: ❌ WS error #1772196687184: 'bool' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 442, in ws_endpoint
+    set_context_from_result(cid, ctx_result, text)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\KaziAI\windows\modules\universal_context.py", line 193, in set_context_from_result
+    intent = result.get("intent", "")
+             ^^^^^^^^^^
+AttributeError: 'bool' object has no attribute 'get'
+2026-05-25 16:03:25,529 [INFO] KaziAI: 📱 Connected: client #1772197463312 | Total: 1
+2026-05-25 16:03:37,127 [ERROR] KaziAI: ❌ WS error #1772197463312: 'bool' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\KaziAI\windows\kazi_server.py", line 442, in ws_endpoint
+    set_context_from_result(cid, ctx_result, text)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\KaziAI\windows\modules\universal_context.py", line 193, in set_context_from_result
+    intent = result.get("intent", "")
+             ^^^^^^^^^^
+AttributeError: 'bool' object has no attribute 'get'
+2026-05-25 16:03:42,315 [INFO] KaziAI: 📱 Connected: client #1772197012848 | Total: 1
+2026-05-25 16:24:34,020 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 16:24:34,020 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 16:24:34,397 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 16:24:34,398 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 16:24:34,404 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 16:24:34,432 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 16:24:37,603 [INFO] KaziAI: 📱 Connected: client #2461420660816 | Total: 1
+2026-05-25 16:24:45,518 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-25 16:24:46,599 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 16:24:46,637 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 16:24:59,777 [INFO] KaziAI: 🎙️  Input: فایل دسکتاپو باز کن
+2026-05-25 16:25:00,112 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 16:25:00,129 [INFO] KaziAI.Brain: 🧠 Parsed: intent=file action=read_file
+2026-05-25 16:25:00,623 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 16:25:59,371 [INFO] KaziAI: 🎙️  Input: دسکتاپ رو باز کن
+2026-05-25 16:25:59,810 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 16:25:59,846 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 16:25:59,847 [INFO] KaziAI.System: Opening app: explorer
+2026-05-25 16:26:41,928 [INFO] KaziAI: 🎙️  Input: تو دسکتاپ,body&mind  رو باز کن
+2026-05-25 16:26:42,483 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 16:26:42,487 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 16:26:42,488 [INFO] KaziAI.System: Opening app: body&mind
+2026-05-25 16:26:42,488 [WARNING] KaziAI.System: Folder path does not exist: C:\KaziAI\body&mind
+2026-05-25 16:29:50,749 [INFO] KaziAI: 📱 Connected: client #2461421316880 | Total: 2
+2026-05-25 16:30:44,791 [INFO] KaziAI: 📱 Disconnected: client #2461421316880
+2026-05-25 16:32:02,318 [INFO] KaziAI: 📱 Connected: client #2461421792304 | Total: 2
+2026-05-25 16:32:02,721 [INFO] KaziAI: 📱 Connected: client #2461422172320 | Total: 3
+2026-05-25 16:32:08,009 [INFO] KaziAI: 📱 Disconnected: client #2461422172320
+2026-05-25 16:32:09,060 [INFO] KaziAI: 📱 Disconnected: client #2461421792304
+2026-05-25 16:41:47,230 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 16:41:47,230 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 16:41:47,610 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 16:41:47,610 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 16:41:47,610 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 16:41:47,631 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 16:41:50,914 [INFO] KaziAI: 📱 Connected: client #2471435544336 | Total: 1
+2026-05-25 16:51:33,219 [INFO] KaziAI: 📱 Disconnected: client #2471435544336
+2026-05-25 16:52:04,444 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 16:52:04,445 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 16:52:04,948 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 16:52:04,948 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 16:52:04,952 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 16:52:05,025 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 16:52:07,623 [INFO] KaziAI: 📱 Connected: client #1294098917136 | Total: 1
+2026-05-25 16:52:07,849 [INFO] KaziAI: 📱 Connected: client #1294099451840 | Total: 2
+2026-05-25 16:52:22,597 [INFO] KaziAI: 🎙️  Input: body&mind  رو باز کن
+2026-05-25 16:52:23,513 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 16:52:23,552 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 16:52:23,554 [INFO] KaziAI.System: [System] Searching for app: body&mind
+2026-05-25 16:55:49,597 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 16:55:49,598 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 16:55:50,111 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 16:55:50,111 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 16:55:50,111 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 16:55:50,165 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 16:55:52,803 [INFO] KaziAI: 📱 Connected: client #1399936018192 | Total: 1
+2026-05-25 16:55:53,196 [INFO] KaziAI: 📱 Connected: client #1399936552896 | Total: 2
+2026-05-25 16:56:09,474 [INFO] KaziAI: 📱 Disconnected: client #1399936552896
+2026-05-25 16:56:09,474 [INFO] KaziAI: 📱 Disconnected: client #1399936018192
+2026-05-25 16:56:32,947 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 16:56:32,947 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 16:56:33,536 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 16:56:33,538 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 16:56:33,540 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 16:56:33,605 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 16:56:36,470 [INFO] KaziAI: 📱 Connected: client #1331817309968 | Total: 1
+2026-05-25 16:56:37,873 [INFO] KaziAI: 📱 Connected: client #1331817844672 | Total: 2
+2026-05-25 16:56:38,703 [INFO] KaziAI: 📱 Connected: client #1331817524272 | Total: 3
+2026-05-25 16:57:25,490 [INFO] KaziAI: 📱 Connected: client #1331818091376 | Total: 4
+2026-05-25 16:58:54,877 [ERROR] asyncio: ConnectionClosedError exception in shielded future
+future: <Future finished exception=ConnectionClosedError(None, Close(code=<CloseCode.INTERNAL_ERROR: 1011>, reason='keepalive ping timeout'), None)>
+Traceback (most recent call last):
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\protocol.py", line 1276, in close_connection
+    await self.transfer_data_task
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\protocol.py", line 940, in transfer_data
+    message = await self.read_message()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\protocol.py", line 1010, in read_message
+    frame = await self.read_data_frame(max_size=self.max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\protocol.py", line 1087, in read_data_frame
+    frame = await self.read_frame(max_size)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\protocol.py", line 1144, in read_frame
+    frame = await Frame.read(
+            ^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\websockets\legacy\framing.py", line 70, in read
+    data = await reader(2)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\streams.py", line 769, in readexactly
+    await self._wait_for_data('readexactly')
+  File "C:\Users\kazem\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\streams.py", line 539, in _wait_for_data
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+websockets.exceptions.ConnectionClosedError: sent 1011 (internal error) keepalive ping timeout; no close frame received
+2026-05-25 16:58:54,900 [INFO] KaziAI: 📱 Disconnected: client #1331818091376
+2026-05-25 17:02:37,470 [INFO] KaziAI: 📱 Disconnected: client #1331817524272
+2026-05-25 17:02:37,484 [INFO] KaziAI: 📱 Disconnected: client #1331817309968
+2026-05-25 17:02:37,484 [INFO] KaziAI: 📱 Disconnected: client #1331817844672
+2026-05-25 17:02:49,615 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 17:02:49,615 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 17:02:50,000 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 17:02:50,000 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 17:02:50,001 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 17:02:50,020 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 17:02:50,342 [INFO] KaziAI: 📱 Connected: client #2091182565136 | Total: 1
+2026-05-25 17:02:50,532 [INFO] KaziAI: 📱 Connected: client #2091183068288 | Total: 2
+2026-05-25 17:02:54,487 [INFO] KaziAI: 📱 Connected: client #2091182763344 | Total: 3
+2026-05-25 17:03:01,039 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 17:03:01,040 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 17:03:01,431 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 17:03:01,432 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 17:03:01,432 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 17:03:01,472 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 17:03:03,938 [INFO] KaziAI: 📱 Connected: client #2398008207120 | Total: 1
+2026-05-25 17:03:04,140 [INFO] KaziAI: 📱 Connected: client #2398008774592 | Total: 2
+2026-05-25 17:03:04,324 [INFO] KaziAI: 📱 Connected: client #2398008421424 | Total: 3
+2026-05-25 17:03:30,962 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 17:03:30,963 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 17:03:31,295 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 17:03:31,297 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 17:03:31,300 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 17:03:31,318 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 17:03:35,509 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 17:03:35,509 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 17:03:35,910 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 17:03:35,911 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 17:03:35,913 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 17:03:35,938 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 17:03:50,208 [INFO] KaziAI: 📱 Disconnected: client #2398008774592
+2026-05-25 17:03:50,208 [INFO] KaziAI: 📱 Disconnected: client #2398008421424
+2026-05-25 17:03:50,209 [INFO] KaziAI: 📱 Disconnected: client #2398008207120
+2026-05-25 17:04:56,007 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 17:04:56,007 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 17:04:56,385 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 17:04:56,385 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 17:04:56,385 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 17:04:56,407 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 17:04:56,587 [INFO] KaziAI: 📱 Connected: client #2086504326928 | Total: 1
+2026-05-25 17:04:57,509 [INFO] KaziAI: 📱 Connected: client #2086504894400 | Total: 2
+2026-05-25 17:05:01,589 [INFO] KaziAI: 📱 Connected: client #2086504541232 | Total: 3
+2026-05-25 17:05:24,080 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 17:05:24,080 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 17:05:24,458 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 17:05:24,462 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 17:05:24,466 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 17:05:24,502 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 17:07:24,092 [INFO] KaziAI.GroqRotator: GroqRotator initialized with 4 keys, model=llama-3.3-70b-versatile
+2026-05-25 17:07:24,092 [INFO] KaziAI.GroqRotator: GroqRotator ready: 4 keys
+2026-05-25 17:07:24,416 [INFO] KaziAI.Brain: ✅ Groq AI initialized — model: llama-3.3-70b-versatile
+2026-05-25 17:07:24,416 [INFO] KaziAI.File: 📁 File Handler initialized
+2026-05-25 17:07:24,417 [INFO] KaziAI.System: ⚙️ System Handler — shutdown=False shell=True
+2026-05-25 17:07:24,443 [INFO] KaziAI: 🚀 Kazi AI starting on 10.16.94.81:8765
+2026-05-25 17:07:24,532 [INFO] KaziAI: 📱 Connected: client #2172749244176 | Total: 1
+2026-05-25 17:07:24,727 [INFO] KaziAI: 📱 Connected: client #2172749811952 | Total: 2
+2026-05-25 17:07:29,505 [INFO] KaziAI: 📱 Connected: client #2172749459056 | Total: 3
+2026-05-25 17:07:44,491 [INFO] KaziAI: 🎙️  Input: سلام
+2026-05-25 17:07:45,592 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:07:45,629 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 17:08:07,910 [INFO] KaziAI: 🎙️  Input: body&mind  رو باز کن تو دسکتاپ
+2026-05-25 17:08:08,550 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:08:08,553 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 17:08:08,554 [INFO] KaziAI.System: [System] Searching for: body&mind
+2026-05-25 17:08:27,165 [INFO] KaziAI: 🎙️  Input: 2026 رو توش باز کن
+2026-05-25 17:08:27,698 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:08:27,702 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 17:08:55,763 [INFO] KaziAI: 🎙️  Input: فایل 2026 رو تو  body&mind  باز کن
+2026-05-25 17:08:56,576 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:08:56,587 [INFO] KaziAI.Brain: 🧠 Parsed: intent=file action=read_file
+2026-05-25 17:08:56,883 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:10:14,935 [INFO] KaziAI: 🎙️  Input: هست تو  body&mind  دقیق فولدر رو باز کن محتوات داخلشو ببین
+2026-05-25 17:10:15,547 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:10:15,554 [WARNING] KaziAI.Brain: ⚠️ JSON parse failed: Extra data: line 1 column 145 (char 144) | raw: {"intent":"file","action":"list_dir","params":{"path":"C:\\\\body&mind"},"lang":"fa","reply":"در حال باز کردن فولدر body&mind و نمایش محتوا..."}}
+2026-05-25 17:10:44,346 [INFO] KaziAI: 🎙️  Input: امازون رو باز کن یه عینک مارک دارو ببر تو سبد کالام
+2026-05-25 17:10:45,016 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:10:45,023 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_url
+2026-05-25 17:11:29,097 [INFO] KaziAI: 🎙️  Input: عینک مارک دار امازون چویس رو خودت اضافه کن
+2026-05-25 17:11:29,458 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:11:29,469 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 17:11:45,164 [INFO] KaziAI: 🎙️  Input: یه عنک ارزون به سبد اضافه کن
+2026-05-25 17:11:45,834 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:11:45,836 [INFO] KaziAI.Brain: 🧠 Parsed: intent=conversation action=
+2026-05-25 17:12:06,860 [INFO] KaziAI: 🎙️  Input: سبد خرید انلاین خوده امازون
+2026-05-25 17:12:07,346 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:12:07,360 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_url
+2026-05-25 17:12:49,961 [INFO] KaziAI: 🎙️  Input: بادی اند مایند رو تو دسکتاپ باز کن
+2026-05-25 17:12:50,661 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:12:50,668 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 17:12:50,671 [INFO] KaziAI.System: [System] Searching for: body and mind
+2026-05-25 17:13:59,284 [INFO] KaziAI: 🎙️  Input: body&mind  رو بازکن از فایل داخلش اسکرین شات بگیر از تو واتساپ بفرست برای شماره +989179790848
+2026-05-25 17:14:00,188 [INFO] httpx: HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 17:14:00,192 [INFO] KaziAI.Brain: 🧠 Parsed: intent=system action=open_app
+2026-05-25 17:14:00,193 [INFO] KaziAI.System: [System] Searching for: body&mind
+2026-05-25 17:14:00,273 [INFO] KaziAI.Context: [Context] Set: type=messenger app=واتساپ client=2172749459056
+2026-05-25 17:37:27,760 [INFO] KaziAI: 📱 Disconnected: client #2172749811952
+2026-05-25 17:37:27,770 [INFO] KaziAI: 📱 Disconnected: client #2172749459056
+2026-05-25 17:37:27,772 [INFO] KaziAI: 📱 Disconnected: client #2172749244176

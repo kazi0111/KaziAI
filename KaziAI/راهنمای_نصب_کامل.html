@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>راهنمای نصب کازی AI — قدم به قدم</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;900&display=swap');
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0a0a14;
+    --bg2: #10101e;
+    --bg3: #16162a;
+    --card: #1a1a30;
+    --accent: #7c6fff;
+    --accent2: #00d4aa;
+    --warn: #ffaa33;
+    --danger: #ff5555;
+    --text: #e8e8f5;
+    --text2: #9090b8;
+    --border: rgba(124,111,255,0.2);
+    --code-bg: #0d1117;
+  }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Vazirmatn', 'Segoe UI', Tahoma, sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    padding: 0;
+  }
+
+  /* ── Header ── */
+  .hero {
+    background: linear-gradient(135deg, #1a0a3a 0%, #0a1a3a 100%);
+    border-bottom: 2px solid var(--accent);
+    text-align: center;
+    padding: 48px 24px 40px;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(124,111,255,0.15);
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    border-radius: 20px;
+    padding: 4px 16px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+    font-weight: 600;
+  }
+  .hero h1 { font-size: 32px; font-weight: 900; color: #fff; margin-bottom: 8px; }
+  .hero p { color: var(--text2); font-size: 15px; }
+  .hero-logo { font-size: 56px; margin-bottom: 16px; }
+
+  /* ── Progress nav ── */
+  .progress-nav {
+    background: var(--bg2);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 24px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  .nav-chip {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    color: var(--text2);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 12px;
+    text-decoration: none;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .nav-chip:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+  /* ── Main content ── */
+  .container { max-width: 820px; margin: 0 auto; padding: 32px 20px 80px; }
+
+  /* ── Phase divider ── */
+  .phase {
+    margin: 40px 0 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .phase-line { flex: 1; height: 1px; background: var(--border); }
+  .phase-label {
+    background: linear-gradient(135deg, var(--accent), #a090ff);
+    color: #fff;
+    padding: 4px 20px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  /* ── Step card ── */
+  .step {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+  .step-header {
+    background: linear-gradient(90deg, rgba(124,111,255,0.12) 0%, transparent 100%);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .step-num {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 900;
+    font-size: 16px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 0 12px rgba(124,111,255,0.4);
+  }
+  .step-title { font-size: 17px; font-weight: 700; color: #fff; }
+  .step-subtitle { font-size: 12px; color: var(--text2); margin-top: 2px; }
+  .step-body { padding: 20px; }
+
+  /* ── Sub-steps ── */
+  .substep {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 16px;
+    align-items: flex-start;
+  }
+  .substep:last-child { margin-bottom: 0; }
+  .substep-num {
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 12px;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .substep-content { flex: 1; }
+  .substep-content strong { color: #fff; }
+
+  /* ── Code block ── */
+  .code-block {
+    background: var(--code-bg);
+    border: 1px solid rgba(124,111,255,0.3);
+    border-radius: 10px;
+    margin: 10px 0;
+    overflow: hidden;
+  }
+  .code-label {
+    background: rgba(124,111,255,0.1);
+    padding: 4px 12px;
+    font-size: 11px;
+    color: var(--accent);
+    font-weight: 600;
+    border-bottom: 1px solid rgba(124,111,255,0.2);
+    letter-spacing: 1px;
+  }
+  .code-content {
+    padding: 12px 16px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 14px;
+    color: #58e;
+    direction: ltr;
+    text-align: left;
+    word-break: break-all;
+    user-select: all;
+    cursor: text;
+  }
+  .code-content .highlight { color: #00d4aa; }
+  .code-content .comment { color: #666; font-style: italic; }
+
+  /* ── Callout boxes ── */
+  .callout {
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin: 12px 0;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 14px;
+  }
+  .callout-icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+  .callout.tip { background: rgba(0,212,170,0.08); border: 1px solid rgba(0,212,170,0.25); }
+  .callout.tip .callout-icon::before { content: '💡'; }
+  .callout.warn { background: rgba(255,170,51,0.08); border: 1px solid rgba(255,170,51,0.3); }
+  .callout.warn .callout-icon::before { content: '⚠️'; }
+  .callout.success { background: rgba(0,212,170,0.05); border: 1px solid rgba(0,212,170,0.2); }
+  .callout.success .callout-icon::before { content: '✅'; }
+  .callout.important { background: rgba(124,111,255,0.08); border: 1px solid rgba(124,111,255,0.3); }
+  .callout.important .callout-icon::before { content: '📌'; }
+
+  /* ── Click instruction ── */
+  .click { display: inline-block; background: rgba(124,111,255,0.15); border: 1px solid var(--accent); border-radius: 6px; padding: 1px 8px; color: #c0b0ff; font-weight: 600; font-size: 13px; }
+  .key { display: inline-block; background: #222; border: 1px solid #555; border-radius: 4px; padding: 1px 8px; color: #ddd; font-family: monospace; font-size: 12px; box-shadow: 0 2px 0 #111; }
+  .path { color: #ffcc66; font-family: monospace; font-size: 13px; }
+  .url { color: #60aeff; font-family: monospace; font-size: 13px; word-break: break-all; }
+
+  /* ── Screenshot placeholder ── */
+  .img-hint {
+    background: rgba(255,255,255,0.03);
+    border: 1px dashed var(--border);
+    border-radius: 8px;
+    padding: 12px;
+    margin: 10px 0;
+    font-size: 12px;
+    color: var(--text2);
+    text-align: center;
+  }
+
+  /* ── Final checklist ── */
+  .checklist { list-style: none; }
+  .checklist li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .checklist li:last-child { border-bottom: none; }
+  .check-box {
+    width: 22px; height: 22px;
+    border: 2px solid var(--accent);
+    border-radius: 6px;
+    flex-shrink: 0;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s;
+  }
+  .check-box.done { background: var(--accent); }
+  .check-box.done::after { content: '✓'; color: #fff; font-size: 14px; font-weight: 700; }
+
+  /* ── Footer ── */
+  .footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text2);
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+
+  /* mobile */
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 22px; }
+    .progress-nav { display: none; }
+    .step-title { font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="hero-logo">🤖</div>
+  <div class="hero-badge">KAZI AI — راهنمای نصب</div>
+  <h1>نصب قدم به قدم برای مبتدی</h1>
+  <p>هر کاری که باید انجام بدی اینجا با جزئیات کامل نوشته شده</p>
+</div>
+
+<!-- Nav -->
+<div class="progress-nav">
+  <a class="nav-chip" href="#step-move">📁 جابجایی فایل‌ها</a>
+  <a class="nav-chip" href="#step-python">🐍 Python</a>
+  <a class="nav-chip" href="#step-groq">🧠 Groq API</a>
+  <a class="nav-chip" href="#step-setup">⚙️ Setup</a>
+  <a class="nav-chip" href="#step-config">📝 Config</a>
+  <a class="nav-chip" href="#step-n8n">🔄 n8n</a>
+  <a class="nav-chip" href="#step-run">▶️ اجرا</a>
+  <a class="nav-chip" href="#step-mobile">📱 موبایل</a>
+  <a class="nav-chip" href="#step-test">🧪 تست</a>
+</div>
+
+<div class="container">
+
+  <!-- ════════════════════════════════════════════ -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">📁 فاز ۱ — آماده‌سازی فایل‌ها</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <!-- STEP 1: Move files -->
+  <div class="step" id="step-move">
+    <div class="step-header">
+      <div class="step-num">۱</div>
+      <div>
+        <div class="step-title">پوشه KaziAI رو به جای درست منتقل کن</div>
+        <div class="step-subtitle">این فایل‌ها رو باید یه جای ثابت بذاری</div>
+      </div>
+    </div>
+    <div class="step-body">
+
+      <div class="substep">
+        <div class="substep-num">۱</div>
+        <div class="substep-content">
+          کلید <kbd class="key">Win</kbd> + <kbd class="key">E</kbd> رو با هم فشار بده<br>
+          <span style="color:var(--text2);font-size:13px;">→ پنجره File Explorer باز میشه</span>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۲</div>
+        <div class="substep-content">
+          توی نوار آدرس بالای پنجره کلیک کن، اینو تایپ کن و Enter بزن:
+          <div class="code-block">
+            <div class="code-label">📂 آدرس</div>
+            <div class="code-content">C:\</div>
+          </div>
+          <span style="color:var(--text2);font-size:13px;">→ محتوای درایو C رو میبینی</span>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۳</div>
+        <div class="substep-content">
+          <strong>پوشه KaziAI</strong> که Claude ساخت رو پیدا کن.<br>
+          احتمالاً توی همین مسیر هست:
+          <div class="code-block">
+            <div class="code-label">📂 مسیر فعلی فایل‌ها</div>
+            <div class="code-content">C:\Users\kazem\AppData\Roaming\Claude\local-agent-mode-sessions\...\outputs\KaziAI</div>
+          </div>
+          <div class="callout tip">
+            <div class="callout-icon"></div>
+            <div>راحت‌ترین راه: توی نوار جستجوی ویندوز (کنار دکمه Start) بنویس <strong>KaziAI</strong> — پوشه پیدا میشه</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۴</div>
+        <div class="substep-content">
+          روی پوشه <strong>KaziAI</strong> کلیک راست کن ← <span class="click">Copy</span> (یا <kbd class="key">Ctrl</kbd>+<kbd class="key">C</kbd>)
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۵</div>
+        <div class="substep-content">
+          برگرد به <span class="path">C:\</span> و <span class="click">Paste</span> کن (یا <kbd class="key">Ctrl</kbd>+<kbd class="key">V</kbd>)<br>
+          <span style="color:var(--text2);font-size:13px;">→ حالا پوشه‌ات باید اینجا باشه: <span class="path">C:\KaziAI</span></span>
+        </div>
+      </div>
+
+      <div class="callout success">
+        <div class="callout-icon"></div>
+        <div>تأیید کن: وقتی توی File Explorer به <span class="path">C:\KaziAI\windows</span> میری باید فایل‌هایی مثل <strong>kazi_server.py</strong> و <strong>setup.bat</strong> ببینی</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════ -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">🐍 فاز ۲ — نصب Python</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <!-- STEP 2: Python -->
+  <div class="step" id="step-python">
+    <div class="step-header">
+      <div class="step-num">۲</div>
+      <div>
+        <div class="step-title">Python رو نصب کن</div>
+        <div class="step-subtitle">اگه قبلاً نصب داری این مرحله رو رد کن</div>
+      </div>
+    </div>
+    <div class="step-body">
+
+      <div class="substep">
+        <div class="substep-num">۱</div>
+        <div class="substep-content">
+          اول چک کن Python نصب داری یا نه:<br>
+          کلید <kbd class="key">Win</kbd> رو بزن، تایپ کن: <strong>cmd</strong>، روی <span class="click">Command Prompt</span> کلیک کن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۲</div>
+        <div class="substep-content">
+          توی پنجره سیاهی که باز شد، این رو تایپ کن و Enter بزن:
+          <div class="code-block">
+            <div class="code-label">تایپ کن</div>
+            <div class="code-content">python --version</div>
+          </div>
+          <div class="callout success">
+            <div class="callout-icon"></div>
+            <div>اگه نوشت <strong>Python 3.x.x</strong> — نصبه! برو مرحله ۳</div>
+          </div>
+          <div class="callout warn">
+            <div class="callout-icon"></div>
+            <div>اگه خطا داد یا چیزی ننوشت — باید نصب کنی، ادامه بده</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۳</div>
+        <div class="substep-content">
+          مرورگر ویندوزت رو باز کن (Edge یا Chrome) و برو به:
+          <div class="code-block">
+            <div class="code-label">🌐 آدرس سایت</div>
+            <div class="code-content"><span class="url">https://www.python.org/downloads</span></div>
+          </div>
+          روی دکمه زرد <span class="click">Download Python 3.x.x</span> کلیک کن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۴</div>
+        <div class="substep-content">
+          فایل دانلود شده رو اجرا کن.<br>
+          ⚠️ <strong style="color:#ffcc44;">مهم‌ترین کار:</strong> قبل از کلیک روی Install، تیک گزینه
+          <span class="click">✅ Add Python to PATH</span>
+          رو بزن (پایین پنجره‌ست)
+          <div class="callout warn">
+            <div class="callout-icon"></div>
+            <div>اگه این تیک رو نزنی، Python کار نمیکنه! حتماً تیکش رو بزن</div>
+          </div>
+          بعد روی <span class="click">Install Now</span> کلیک کن و صبر کن تا تموم بشه
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۵</div>
+        <div class="substep-content">
+          بعد از نصب، cmd رو ببند و دوباره باز کن (این مهمه)، دوباره تست کن:
+          <div class="code-block">
+            <div class="code-label">تایپ کن</div>
+            <div class="code-content">python --version</div>
+          </div>
+          باید بنویسه Python 3.xx
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════ -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">🧠 فاز ۳ — API Key رایگان هوش مصنوعی</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <!-- STEP 3: Groq -->
+  <div class="step" id="step-groq">
+    <div class="step-header">
+      <div class="step-num">۳</div>
+      <div>
+        <div class="step-title">Groq API Key رو بگیر (کاملاً رایگان)</div>
+        <div class="step-subtitle">مغز هوشمند کازی — بدون این کار نمیکنه</div>
+      </div>
+    </div>
+    <div class="step-body">
+
+      <div class="substep">
+        <div class="substep-num">۱</div>
+        <div class="substep-content">
+          توی مرورگر برو به:
+          <div class="code-block">
+            <div class="code-label">🌐 آدرس</div>
+            <div class="code-content"><span class="url">https://console.groq.com</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۲</div>
+        <div class="substep-content">
+          روی <span class="click">Sign Up</span> کلیک کن<br>
+          میتونی با گوگل ثبت‌نام کنی — <span class="click">Continue with Google</span> رو بزن<br>
+          <span style="color:var(--text2);font-size:13px;">ایمیل Gmail خودت رو انتخاب کن</span>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۳</div>
+        <div class="substep-content">
+          بعد از ورود، از منوی سمت چپ روی <span class="click">API Keys</span> کلیک کن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۴</div>
+        <div class="substep-content">
+          روی دکمه <span class="click">+ Create API Key</span> کلیک کن<br>
+          یه اسم براش بنویس (مثلاً: <strong>KaziAI</strong>)<br>
+          روی <span class="click">Submit</span> کلیک کن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۵</div>
+        <div class="substep-content">
+          یه کد طولانی نشون میده که با <strong>gsk_</strong> شروع میشه — این API Key توئه<br>
+          <strong style="color:#ff5555;">⚠️ فقط یه بار نشون داده میشه!</strong> همین الان کپی کن (<span class="click">Copy</span> رو بزن) و یه جای موقت (Notepad) paste کن
+        </div>
+      </div>
+
+      <div class="callout important">
+        <div class="callout-icon"></div>
+        <div>این کد رو نگه دار — بعداً توی config.json بهش نیاز داری. شبیه اینه:<br>
+        <span style="font-family:monospace;color:#7c6fff;font-size:13px;">gsk_abc123def456ghi789...</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════ -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">⚙️ فاز ۴ — نصب پکیج‌ها</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <!-- STEP 4: setup.bat -->
+  <div class="step" id="step-setup">
+    <div class="step-header">
+      <div class="step-num">۴</div>
+      <div>
+        <div class="step-title">setup.bat رو اجرا کن</div>
+        <div class="step-subtitle">نصب خودکار همه ابزارهای مورد نیاز</div>
+      </div>
+    </div>
+    <div class="step-body">
+
+      <div class="substep">
+        <div class="substep-num">۱</div>
+        <div class="substep-content">
+          توی File Explorer برو به:
+          <div class="code-block">
+            <div class="code-label">📂 مسیر</div>
+            <div class="code-content">C:\KaziAI\windows</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۲</div>
+        <div class="substep-content">
+          فایل <strong>setup.bat</strong> رو پیدا کن<br>
+          روش کلیک راست کن ← <span class="click">Run as administrator</span><br>
+          اگه پرسید «میخوای تغییرات بده؟» — <span class="click">Yes</span> بزن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۳</div>
+        <div class="substep-content">
+          یه پنجره سیاه باز میشه و شروع به نوشتن میکنه<br>
+          <span style="color:var(--text2);font-size:13px;">ممکنه ۱ تا ۳ دقیقه طول بکشه — صبر کن</span>
+          <div class="callout tip">
+            <div class="callout-icon"></div>
+            <div>اگه یه چیزی پرسید «Proceed? [y/n]» — <kbd class="key">y</kbd> بزن و Enter</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۴</div>
+        <div class="substep-content">
+          وقتی تموم شد، آخرش باید بنویسه <strong style="color:#00d4aa;">Setup complete!</strong><br>
+          هر کلیدی بزن تا پنجره بسته بشه
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════ -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">📝 فاز ۵ — تنظیمات</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <!-- STEP 5: config.json -->
+  <div class="step" id="step-config">
+    <div class="step-header">
+      <div class="step-num">۵</div>
+      <div>
+        <div class="step-title">فایل تنظیمات config.json رو ویرایش کن</div>
+        <div class="step-subtitle">API Key ات رو اینجا وارد میکنی</div>
+      </div>
+    </div>
+    <div class="step-body">
+
+      <div class="substep">
+        <div class="substep-num">۱</div>
+        <div class="substep-content">
+          برو به پوشه <span class="path">C:\KaziAI\windows</span><br>
+          فایل <strong>config.json</strong> رو پیدا کن (اگه نیست، مرحله ۴ رو دوباره اجرا کن)
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۲</div>
+        <div class="substep-content">
+          روی <strong>config.json</strong> کلیک راست کن ← <span class="click">Open with</span> ← <span class="click">Notepad</span><br>
+          (یا اگه VS Code نصب داری: <span class="click">Open with Code</span> — خیلی بهتره)
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۳</div>
+        <div class="substep-content">
+          این خط رو پیدا کن:
+          <div class="code-block">
+            <div class="code-label">این رو پیدا کن</div>
+            <div class="code-content">"api_key": "<span class="highlight">YOUR_GROQ_API_KEY_HERE</span>"</div>
+          </div>
+          <strong>YOUR_GROQ_API_KEY_HERE</strong> رو پاک کن و API Key که از Groq گرفتی رو جاش paste کن:<br>
+          <div class="code-block">
+            <div class="code-label">بعد از تغییر باید اینطوری باشه</div>
+            <div class="code-content">"api_key": "<span class="highlight">gsk_اینجا_کلیدت_رو_بذار</span>"</div>
+          </div>
+          <div class="callout warn">
+            <div class="callout-icon"></div>
+            <div>علامت‌های کوتیشن " " رو حذف نکن! فقط متن داخلش رو عوض کن</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۴</div>
+        <div class="substep-content">
+          فایل رو ذخیره کن: <kbd class="key">Ctrl</kbd>+<kbd class="key">S</kbd>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۵</div>
+        <div class="substep-content">
+          همچنین توی همین فایل، خط <strong>auth_token</strong> رو پیدا کن — یه رشته تصادفی خودکار ساخته شده<br>
+          <strong>این رو جایی یادداشت کن</strong> (مثلاً Notepad) چون بعداً برای موبایل نیاز داری:
+          <div class="code-block">
+            <div class="code-label">این خط رو پیدا کن و مقدارش رو یادداشت کن</div>
+            <div class="code-content">"auth_token": "<span class="highlight">abc123def456...</span>"</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════ -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">🔄 فاز ۶ — تنظیم n8n و ایمیل</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <!-- STEP 6: n8n Gmail -->
+  <div class="step" id="step-n8n">
+    <div class="step-header">
+      <div class="step-num">۶</div>
+      <div>
+        <div class="step-title">Gmail رو به n8n وصل کن</div>
+        <div class="step-subtitle">n8n مسئول خوندن و فرستادن ایمیله</div>
+      </div>
+    </div>
+    <div class="step-body">
+
+      <div class="callout important">
+        <div class="callout-icon"></div>
+        <div>قبل از این مرحله مطمئن شو Docker Desktop داره اجرا میشه (آیکونش باید توی system tray پایین سمت راست باشه)</div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۱</div>
+        <div class="substep-content">
+          مرورگر رو باز کن و برو به:
+          <div class="code-block">
+            <div class="code-label">🌐 آدرس n8n</div>
+            <div class="code-content"><span class="url">http://localhost:5678</span></div>
+          </div>
+          داشبورد n8n باید باز بشه
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۲</div>
+        <div class="substep-content">
+          <strong>ساخت Credential برای Gmail:</strong><br><br>
+          از منوی سمت چپ روی <span class="click">Credentials</span> کلیک کن<br>
+          ↓ روی <span class="click">Add Credential</span> کلیک کن<br>
+          ↓ توی باکس جستجو بنویس: <strong>Gmail OAuth2</strong><br>
+          ↓ روی <span class="click">Gmail OAuth2 API</span> کلیک کن<br>
+          ↓ روی <span class="click">Connect my account</span> کلیک کن<br>
+          ↓ پنجره‌ای باز میشه — Gmail خودت رو انتخاب کن<br>
+          ↓ روی <span class="click">Allow</span> کلیک کن<br>
+          ↓ روی <span class="click">Save</span> کلیک کن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۳</div>
+        <div class="substep-content">
+          <strong>Import کردن Workflow Gmail:</strong><br><br>
+          از منوی چپ روی <span class="click">Workflows</span> کلیک کن<br>
+          ↓ روی دکمه <span class="click">+ New Workflow</span> کلیک کن<br>
+          ↓ بالا سمت راست روی <span class="click">⋮ (سه نقطه)</span> کلیک کن<br>
+          ↓ روی <span class="click">Import from File</span> کلیک کن<br>
+          ↓ برو به <span class="path">C:\KaziAI\windows\n8n_workflows</span><br>
+          ↓ فایل <strong>kazi_gmail_workflow.json</strong> رو انتخاب کن و <span class="click">Open</span><br>
+          ↓ Workflow باز میشه با چند تا نود (جعبه)
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۴</div>
+        <div class="substep-content">
+          <strong>وصل کردن Gmail Credential به Workflow:</strong><br><br>
+          روی هر نود Gmail (جعبه‌های سبز/قرمز) دابل‌کلیک کن<br>
+          ↓ بخش <strong>Credential</strong> رو پیدا کن<br>
+          ↓ از dropdown حساب Gmail که اضافه کردی رو انتخاب کن<br>
+          ↓ روی <span class="click">Close</span> کلیک کن<br>
+          ↓ این کار رو برای <strong>همه ۴ تا نود Gmail</strong> تکرار کن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۵</div>
+        <div class="substep-content">
+          <strong>Save و Activate:</strong><br><br>
+          <kbd class="key">Ctrl</kbd>+<kbd class="key">S</kbd> بزن تا ذخیره بشه<br>
+          ↓ بالا سمت راست toggle رو از <strong>Inactive</strong> به <span style="color:#00d4aa;"><strong>Active</strong></span> ببر<br>
+          ↓ باید بنویسه <strong style="color:#00d4aa;">Active</strong>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۶</div>
+        <div class="substep-content">
+          <strong>همین کار رو برای Outlook تکرار کن:</strong><br><br>
+          فایل <strong>kazi_outlook_workflow.json</strong> رو import کن<br>
+          ↓ این بار Credential رو برای <strong>Microsoft Outlook OAuth2</strong> بساز<br>
+          ↓ حساب Outlook/Hotmail خودت رو وصل کن<br>
+          ↓ Save و Activate
+        </div>
+      </div>
+
+      <div class="callout tip">
+        <div class="callout-icon"></div>
+        <div>Yahoo Mail: فعلاً از طریق IMAP کار میکنه — بعداً اگه خواستی اضافه میکنیم. Gmail و Outlook الان کافیه.</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════ -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">▶️ فاز ۷ — اجرای سرور</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <!-- STEP 7: Run server -->
+  <div class="step" id="step-run">
+    <div class="step-header">
+      <div class="step-num">۷</div>
+      <div>
+        <div class="step-title">سرور Kazi رو اجرا کن</div>
+        <div class="step-subtitle">از اینجا به بعد کازی زنده میشه!</div>
+      </div>
+    </div>
+    <div class="step-body">
+
+      <div class="substep">
+        <div class="substep-num">۱</div>
+        <div class="substep-content">
+          توی File Explorer برو به:
+          <div class="code-block">
+            <div class="code-label">📂 مسیر</div>
+            <div class="code-content">C:\KaziAI\windows</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۲</div>
+        <div class="substep-content">
+          فایل <strong>start_kazi.bat</strong> رو پیدا کن<br>
+          روش دابل‌کلیک کن (یا کلیک راست → <span class="click">Run as administrator</span>)
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۳</div>
+        <div class="substep-content">
+          یه پنجره سیاه باز میشه — باید این رو ببینی:
+          <div class="code-block">
+            <div class="code-label">✅ خروجی موفق</div>
+            <div class="code-content">╔═══════════════════════════════════════════╗
+║    🤖  KAZI AI                            ║
+║  📡  Server IP  : <span class="highlight">192.168.1.X</span>           ║
+║  📱  Mobile App : <span class="highlight">http://192.168.1.X:8765/</span>║
+║  🔑  Auth Token : <span class="highlight">abc123...</span>              ║
+╚═══════════════════════════════════════════╝</div>
+          </div>
+          <div class="callout important">
+            <div class="callout-icon"></div>
+            <div>
+              <strong>آدرس IP</strong> که نشون میده رو یادداشت کن! مثلاً: <span class="path">192.168.1.5</span><br>
+              این پنجره رو <strong>نبند</strong> — کازی داره اجرا میشه
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۴</div>
+        <div class="substep-content">
+          اگه ویندوز firewall پرسید «Allow access؟» — <span class="click">Allow access</span> بزن
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════ -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">📱 فاز ۸ — تنظیم موبایل</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <!-- STEP 8: Mobile -->
+  <div class="step" id="step-mobile">
+    <div class="step-header">
+      <div class="step-num">۸</div>
+      <div>
+        <div class="step-title">اپ کازی رو روی موبایل نصب کن</div>
+        <div class="step-subtitle">اندروید — Google Chrome</div>
+      </div>
+    </div>
+    <div class="step-body">
+
+      <div class="callout warn">
+        <div class="callout-icon"></div>
+        <div><strong>مهم:</strong> موبایل و ویندوز باید روی <strong>یه WiFi</strong> باشن</div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۱</div>
+        <div class="substep-content">
+          <strong>Chrome</strong> اندروید رو باز کن<br>
+          (نه Firefox، نه Edge — حتماً Chrome)
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۲</div>
+        <div class="substep-content">
+          توی نوار آدرس این رو تایپ کن:<br>
+          (به جای X.X آدرس IP که از سرور یادداشت کردی رو بذار)
+          <div class="code-block">
+            <div class="code-label">🌐 آدرس — در Chrome موبایل تایپ کن</div>
+            <div class="code-content">http://<span class="highlight">192.168.1.X</span>:8765</div>
+          </div>
+          مثلاً: <span class="url">http://192.168.1.5:8765</span>
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۳</div>
+        <div class="substep-content">
+          صفحه اپ کازی باز میشه (مشکی با لوگوی KAZI)<br>
+          پنجره تنظیمات ⚙️ شاید خودش باز بشه — اگه نشد روی آیکون ⚙️ بالا سمت چپ ضربه بزن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۴</div>
+        <div class="substep-content">
+          <strong>فرم تنظیمات رو پر کن:</strong>
+          <div class="code-block">
+            <div class="code-label">📝 مقادیر</div>
+            <div class="code-content"><span class="comment">آدرس سرور (IP ویندوز):</span>  192.168.1.X
+<span class="comment">پورت:</span>                       8765
+<span class="comment">توکن امنیتی:</span>               <span class="highlight">همون auth_token از config.json</span></div>
+          </div>
+          روی <span class="click">💾 ذخیره و وصل شو</span> ضربه بزن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۵</div>
+        <div class="substep-content">
+          اگه همه چیز درسته، بالای صفحه میبینی:<br>
+          <span style="color:#00d4aa;font-weight:600;">● متصل به 192.168.1.X</span><br>
+          و یه پیام خوش‌آمدگویی فارسی
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۶</div>
+        <div class="substep-content">
+          <strong>نصب به عنوان PWA (مثل یه اپ واقعی):</strong><br><br>
+          منوی ⋮ (سه نقطه) Chrome رو باز کن<br>
+          ↓ روی <span class="click">افزودن به صفحه اصلی</span> یا <span class="click">Add to Home Screen</span> ضربه بزن<br>
+          ↓ روی <span class="click">Add</span> ضربه بزن<br>
+          ↓ آیکون کازی روی صفحه اصلی موبایلت اضافه میشه!
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════ -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">🧪 فاز ۹ — تست کامل</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <!-- STEP 9: Test -->
+  <div class="step" id="step-test">
+    <div class="step-header">
+      <div class="step-num">۹</div>
+      <div>
+        <div class="step-title">همه چیز رو تست کن</div>
+        <div class="step-subtitle">مطمئن شو کازی داره کار میکنه</div>
+      </div>
+    </div>
+    <div class="step-body">
+
+      <div class="substep">
+        <div class="substep-num">۱</div>
+        <div class="substep-content">
+          <strong>تست ۱ — وضعیت سیستم:</strong><br>
+          توی اپ کازی (موبایل) روی میکروفون ضربه بزن و بگو:
+          <div class="code-block">
+            <div class="code-label">🎙️ بگو</div>
+            <div class="code-content">وضعیت سیستم چیه؟</div>
+          </div>
+          باید اطلاعات CPU، RAM، دیسک رو بهت بگه ✅
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۲</div>
+        <div class="substep-content">
+          <strong>تست ۲ — باز کردن برنامه:</strong>
+          <div class="code-block">
+            <div class="code-label">🎙️ بگو</div>
+            <div class="code-content">نوت‌پد رو باز کن</div>
+          </div>
+          باید Notepad روی ویندوز باز بشه ✅
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۳</div>
+        <div class="substep-content">
+          <strong>تست ۳ — فایل:</strong>
+          <div class="code-block">
+            <div class="code-label">🎙️ بگو</div>
+            <div class="code-content">فولدر دانلودم رو نشونم بده</div>
+          </div>
+          باید لیست فایل‌های پوشه Downloads رو ببینی ✅
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۴</div>
+        <div class="substep-content">
+          <strong>تست ۴ — ایمیل (بعد از تنظیم n8n):</strong>
+          <div class="code-block">
+            <div class="code-label">🎙️ بگو</div>
+            <div class="code-content">ایمیل‌های خوانده نشده‌ام رو نشونم بده</div>
+          </div>
+          باید لیست ایمیل‌ها رو ببینی ✅
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">۵</div>
+        <div class="substep-content">
+          <strong>تست Wake Word:</strong><br>
+          اپ رو باز بذار و کمی دور باش. بگو:
+          <div class="code-block">
+            <div class="code-label">🎙️ بگو</div>
+            <div class="code-content">Hey Kazi، ساعت چنده؟</div>
+          </div>
+          باید بدون لمس موبایل، کازی جواب بده ✅
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════ -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">🔧 عیب‌یابی</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <div class="step">
+    <div class="step-header">
+      <div class="step-num" style="background:var(--warn);">!</div>
+      <div>
+        <div class="step-title">مشکل داری؟ اینجا چک کن</div>
+      </div>
+    </div>
+    <div class="step-body">
+
+      <div class="substep">
+        <div class="substep-num">❌</div>
+        <div class="substep-content">
+          <strong>موبایل وصل نمیشه:</strong><br>
+          ۱. مطمئن شو هر دو روی یه WiFi هستن<br>
+          ۲. سرور ویندوز داره اجرا میشه؟ (پنجره cmd رو چک کن)<br>
+          ۳. ویندوز فایروال: برو Control Panel → Windows Firewall → «Allow an app» → python.exe رو اضافه کن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">❌</div>
+        <div class="substep-content">
+          <strong>ایمیل کار نمیکنه:</strong><br>
+          ۱. Docker Desktop داره اجرا میشه؟<br>
+          ۲. Workflow توی n8n Active هست؟<br>
+          ۳. Credential رو درست وصل کردی؟ (مرحله ۶ رو دوباره ببین)
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">❌</div>
+        <div class="substep-content">
+          <strong>setup.bat خطا داد:</strong><br>
+          ۱. مطمئن شو Python نصبه و PATH درسته<br>
+          ۲. اینترنت وصله؟<br>
+          ۳. آنتی‌ویروس ممکنه بلاک کنه — موقتاً خاموشش کن
+        </div>
+      </div>
+
+      <div class="substep">
+        <div class="substep-num">❌</div>
+        <div class="substep-content">
+          <strong>AI جواب نمیده یا خطای AI میده:</strong><br>
+          ۱. API key رو توی config.json درست وارد کردی؟<br>
+          ۲. اینترنت وصله؟<br>
+          ۳. برو <span class="url">console.groq.com</span> و چک کن key معتبره
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Final checklist -->
+  <div class="phase">
+    <div class="phase-line"></div>
+    <div class="phase-label">✅ چک‌لیست نهایی</div>
+    <div class="phase-line"></div>
+  </div>
+
+  <div class="step">
+    <div class="step-body">
+      <ul class="checklist" id="checklist">
+        <li><div class="check-box" onclick="toggle(this)"></div><span>پوشه KaziAI توی C:\ کپی شد</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>Python نصب و کار میکنه</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>Groq API Key گرفتم و در config.json وارد کردم</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>setup.bat رو اجرا کردم</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>n8n باز میشه (localhost:5678)</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>Gmail Credential توی n8n ساختم</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>Gmail Workflow رو import و activate کردم</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>start_kazi.bat اجرا شد و IP رو نشون داد</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>موبایل وصل شد (متصل نوشته)</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>اپ رو به Home Screen اضافه کردم</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>تست وضعیت سیستم کار کرد</span></li>
+        <li><div class="check-box" onclick="toggle(this)"></div><span>تست ایمیل کار کرد</span></li>
+      </ul>
+    </div>
+  </div>
+
+</div><!-- /container -->
+
+<div class="footer">
+  🤖 Kazi AI — ساخته شده با n8n + FastAPI + Groq AI<br>
+  <span style="color:var(--accent)">هر مشکلی داشتی از Claude بپرس</span>
+</div>
+
+<script>
+function toggle(el) {
+  el.classList.toggle('done');
+  // Save state
+  const items = document.querySelectorAll('.check-box');
+  const state = Array.from(items).map(i => i.classList.contains('done'));
+  localStorage.setItem('kazi_checklist', JSON.stringify(state));
+}
+
+// Restore state
+window.onload = () => {
+  const saved = JSON.parse(localStorage.getItem('kazi_checklist') || '[]');
+  const items = document.querySelectorAll('.check-box');
+  saved.forEach((done, i) => { if (done && items[i]) items[i].classList.add('done'); });
+};
+</script>
+
+</body>
+</html>

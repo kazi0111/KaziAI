@@ -1,0 +1,49 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8765,
+    "auth_token": "kazi-secret-token-2024"
+  },
+  "ai": {
+    "provider": "groq",
+    "api_key": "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",
+    "model": "llama-3.3-70b-versatile",
+    "api_keys": [
+      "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",
+      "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",
+      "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",
+      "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"
+    ]
+  },
+  "n8n": {
+    "base_url": "http://localhost:5678",
+    "webhooks": {
+      "email_gmail_get_unread": "kazi-gmail-unread",
+      "email_gmail_send": "kazi-gmail-send",
+      "email_gmail_search": "kazi-gmail-search",
+      "email_gmail_delete": "kazi-gmail-delete",
+      "email_outlook_get_unread": "kazi-outlook-unread",
+      "email_outlook_send": "kazi-outlook-send",
+      "email_outlook_search": "kazi-outlook-search",
+      "email_outlook_delete": "kazi-outlook-delete",
+      "email_yahoo_get_unread": "kazi-yahoo-unread",
+      "email_yahoo_send": "kazi-yahoo-send",
+      "email_yahoo_search": "kazi-yahoo-search",
+      "email_exchange_get_unread": "kazi-exchange-unread",
+      "email_exchange_send": "kazi-exchange-send"
+    }
+  },
+  "system": {
+    "allowed_paths": [
+      "C:\\Users",
+      "D:\\",
+      "E:\\"
+    ],
+    "allow_shutdown": false,
+    "allow_shell_commands": true
+  },
+  "email": {
+    "gmail_user": "kazem.ra7imi@gmail.com",
+    "gmail_app_password": "kbsi tyjr xzsu squt"
+  }
+}
