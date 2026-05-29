@@ -1,7 +1,8 @@
 # ══════════════════════════════════════════════
 # KAZI AI — Python Dependencies
-# ══════════════════════════════════════════════
 # Install: pip install -r requirements.txt
+# بعد از نصب: playwright install chromium
+# ══════════════════════════════════════════════
 
 # Core server
 fastapi>=0.110.0
@@ -10,15 +11,24 @@ uvicorn[standard]>=0.27.0
 # AI (Groq - free tier)
 groq>=0.9.0
 
-# HTTP client (for n8n webhooks)
+# HTTP client
 requests>=2.31.0
 
 # System monitoring
 psutil>=5.9.8
 
-# Screenshot (optional but recommended)
+# Screenshot + keyboard automation
 pyautogui>=0.9.54
 Pillow>=10.2.0
+pyperclip>=1.8.2
 
-# Windows utilities (optional - for advanced features)
+# Browser automation (Playwright)
+# After install run: playwright install chromium
+playwright>=1.40.0
+
+# Windows audio control (for set_volume)
+pycaw>=20221227; sys_platform == "win32"
+comtypes>=1.2.0; sys_platform == "win32"
+
+# Windows utilities
 pywin32>=306; sys_platform == "win32"

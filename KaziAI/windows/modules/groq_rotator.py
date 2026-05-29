@@ -175,6 +175,28 @@ class GroqRotator:
             raise last_exc
         raise AllKeysExhausted("همه key ها امتحان شدن")
 
+    # ── chat_sync: نسخه sync برای استفاده از thread ─────────────────
+    def chat_sync(
+        self,
+        messages: List[Dict],
+        temperature: float = 0.7,
+        max_tokens: int = 2048,
+        **kwargs,
+    ) -> str:
+        """Wrapper همگام برای chat() — از thread بدون event loop صدا زده میشه"""
+        import asyncio
+        try:
+            # اگه loop ای در حال اجرا نیست → مستقیم run کن
+            loop = asyncio.new_event_loop()
+            try:
+                return loop.run_until_complete(
+                    self.chat(messages, temperature, max_tokens, **kwargs)
+                )
+            finally:
+                loop.close()
+        except Exception as e:
+            raise RuntimeError(f"chat_sync failed: {e}") from e
+
     # ── آمار ──────────────────────────────────────────────────────────
     def status(self) -> Dict:
         now = time.time()

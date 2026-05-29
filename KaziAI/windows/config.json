@@ -2,17 +2,16 @@
   "server": {
     "host": "0.0.0.0",
     "port": 8765,
-    "auth_token": "kazi-secret-token-2024"
+    "auth_token": "YOUR_AUTH_TOKEN_HERE"
   },
   "ai": {
     "provider": "groq",
-    "api_key": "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",
+    "api_key": "YOUR_GROQ_API_KEY_HERE",
     "model": "llama-3.3-70b-versatile",
     "api_keys": [
-      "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",
-      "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",
-      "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",
-      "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"
+      "YOUR_GROQ_API_KEY_1",
+      "YOUR_GROQ_API_KEY_2",
+      "YOUR_GROQ_API_KEY_3"
     ]
   },
   "n8n": {
@@ -43,7 +42,22 @@
     "allow_shell_commands": true
   },
   "email": {
-    "gmail_user": "kazem.ra7imi@gmail.com",
-    "gmail_app_password": "kbsi tyjr xzsu squt"
+    "gmail_user": "YOUR_GMAIL_ADDRESS",
+    "gmail_app_password": "YOUR_GMAIL_APP_PASSWORD"
+  },
+  "phone": {
+    "default_country": "IR",
+    "known_prefixes": {
+      "055": "AE",
+      "050": "AE",
+      "056": "AE",
+      "058": "AE",
+      "057": "AE",
+      "054": "SA",
+      "053": "SA",
+      "051": "SA",
+      "052": "SA",
+      "09":  "IR"
+    }
   }
 }

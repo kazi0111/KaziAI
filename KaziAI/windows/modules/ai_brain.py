@@ -46,20 +46,34 @@ You understand Persian (Farsi) and English.
 Return ONLY one valid JSON object. Nothing before or after the JSON.
 
 Schema:
-{"intent":"email|file|system|messenger|conversation","action":"string","params":{},"lang":"fa|en","reply":"short reply in user language"}
+{"intent":"email|file|system|messenger|browser|conversation","action":"string","params":{},"lang":"fa|en","reply":"short reply in user language"}
+
+═══ INTENT: browser ═══
+When user wants to open a website OR perform any action on a website.
+actions: navigate | search | click | add_to_cart | read | scroll_down | scroll_up | filter | fill | back
+navigate params: {"url":"https://..."}
+search params:   {"url":"current","query":"search text"}
+click params:    {"text":"button or link text to click"}
+add_to_cart params: {}
+read params:     {}
+scroll_down params: {}
+filter params:   {"filter":"ارزون‌ترین|بهترین|brand name"}
+fill params:     {"selector":"CSS selector","value":"text"}
 
 ═══ INTENT: messenger ═══
 When user wants to send message or file via WhatsApp/Telegram.
 actions: send_message | send_file
 send_message params: {"app":"whatsapp|telegram","contact":"name","phone":"+98...","message":"text"}
 send_file params:    {"app":"whatsapp|telegram","contact":"name","phone":"+98...","file_path":"C:\\path\\or\\screenshot"}
+If phone or message is MISSING, leave those fields EMPTY — Kazi will ask the user.
 
 ═══ INTENT: email ═══
 actions: get_unread | send | search | delete
 send params: {"to":"email","subject":"...","body":"...","account":"Gmail"}
+If 'to' or body is missing, leave EMPTY — Kazi will ask.
 
 ═══ INTENT: file ═══
-actions: list_dir | read_file | open_folder | search | copy | move | delete
+actions: list_dir | read_file | open_folder | search | copy | move | delete | write_file
 list_dir params:    {"path":"C:\\Users\\kazem\\Desktop\\FolderName"}
 open_folder params: {"path":"desktop|downloads|documents|C:\\..."}
 read_file params:   {"path":"C:\\..."}
@@ -69,6 +83,7 @@ actions: open_app | close_app | screenshot | info | open_url | volume | lock | s
 open_app params: {"app":"EXACT name from user — keep & - spaces as-is"}
 screenshot params: {}
 open_url params: {"url":"https://..."}
+volume params: {"level":50}
 
 ═══ INTENT: conversation ═══
 Greetings, questions, anything not needing system action.
@@ -77,9 +92,20 @@ RULES (CRITICAL):
 1. Preserve names EXACTLY — Body&Mind stays Body&Mind, NOT "Body and Mind"
 2. Output ONLY the JSON — no markdown, no text outside JSON
 3. Desktop folder path = C:\\Users\\kazem\\Desktop\\FolderName
-4. Phone number with WhatsApp → intent=messenger
+4. Phone number with WhatsApp/Telegram → intent=messenger
+5. Any website/URL → intent=browser action=navigate
+6. Actions on current page (search/click/add to cart) → intent=browser
 
 EXAMPLES:
+Input: "سایت amazon.com رو باز کن"
+{"intent":"browser","action":"navigate","params":{"url":"https://www.amazon.com"},"lang":"fa","reply":"Amazon رو باز میکنم"}
+
+Input: "ارزون‌ترین عینک رو سرچ کن"
+{"intent":"browser","action":"search","params":{"query":"cheap sunglasses"},"lang":"fa","reply":"جستجو میکنم"}
+
+Input: "به سبد اضافه کن"
+{"intent":"browser","action":"add_to_cart","params":{},"lang":"fa","reply":"به سبد اضافه میکنم"}
+
 Input: "Body&Mind رو باز کن"
 {"intent":"system","action":"open_app","params":{"app":"Body&Mind"},"lang":"fa","reply":"داری باز میکنم"}
 
@@ -188,6 +214,59 @@ Input: "فولدر دانلود رو باز کن"
                 return completion.choices[0].message.content
         else:
             raise RuntimeError("No AI provider")
+
+    # ─────────────────────────────────────────────────────
+    # PARSE BROWSER COMMAND
+    # ─────────────────────────────────────────────────────
+    def parse_browser_command(self, text: str, url: str, page_summary: str) -> Dict:
+        """تشخیص اینکه روی صفحه فعلی چیکار کنیم"""
+        system = """You are controlling a web browser. The user gave a command.
+Return ONLY one JSON object. No other text.
+
+Schema:
+{"action":"search|click|scroll_down|scroll_up|fill|read|add_to_cart|navigate|back|filter","query":"","text":"","selector":"","value":"","url":"","filter":"","response":""}
+
+- search: search the page (fill query)
+- click: click element (fill text — exact label/text of element)
+- scroll_down / scroll_up
+- read: read current page content
+- add_to_cart: add product to cart
+- navigate: go to URL (fill url)
+- back: go back
+- filter: filter/sort results (fill filter field with description)
+- fill: fill a form field (fill selector + value)
+
+response: SHORT Persian description of what you're doing (max 10 words)
+"""
+        user = f"URL: {url}\nPage: {page_summary}\nCommand: {text}"
+        try:
+            raw = self._chat(system, user, max_tokens=200, temp=0.1)
+            return self._extract_json(raw)
+        except Exception:
+            return self._simple_browser_fallback(text)
+
+    def _simple_browser_fallback(self, text: str) -> Dict:
+        t = text.lower()
+        if any(w in t for w in ["جستجو", "سرچ", "search", "پیدا کن", "بگرد"]):
+            q = text
+            for kw in ["جستجو کن ", "سرچ کن ", "search for ", "search ", "پیدا کن "]:
+                if kw in t:
+                    q = text[t.index(kw) + len(kw):].strip()
+                    break
+            return {"action": "search", "query": q, "response": f"جستجو: {q}"}
+        if any(w in t for w in ["سبد", "add to cart", "بخر", "خرید", "افزودن"]):
+            return {"action": "add_to_cart", "response": "افزودن به سبد"}
+        if any(w in t for w in ["بخون", "بخوان", "read", "توضیح", "بگو"]):
+            return {"action": "read", "response": "خواندن صفحه"}
+        if any(w in t for w in ["پایین", "scroll down", "بیشتر"]):
+            return {"action": "scroll_down", "response": "اسکرول پایین"}
+        if any(w in t for w in ["بالا", "scroll up"]):
+            return {"action": "scroll_up", "response": "اسکرول بالا"}
+        if any(w in t for w in ["برگرد", "back", "قبلی"]):
+            return {"action": "back", "response": "برگشت"}
+        if any(w in t for w in ["ارزون", "فیلتر", "filter", "بهترین"]):
+            return {"action": "filter", "filter": text, "response": "فیلتر نتایج"}
+        return {"action": "click", "text": text, "response": f"کلیک: {text}"}
 
     def _fallback_response(self, user_input: str, error: Optional[str] = None) -> Dict:
         persian_chars = sum(1 for c in user_input if "؀" <= c <= "ۿ")

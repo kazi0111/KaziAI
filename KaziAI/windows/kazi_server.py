@@ -42,7 +42,12 @@ from modules.ai_brain import AIBrain
 from modules.email_handler import EmailHandler
 from modules.file_handler import FileHandler
 from modules.system_handler import SystemHandler
-from modules.universal_context import handle_universal_context, set_context_from_result, remove_context
+from modules.messenger_handler import MessengerHandler
+from modules.browser_handler import get_browser_handler, init_browser_handler
+from modules.universal_context import (
+    handle_universal_context, set_context_from_result, remove_context,
+    get_context, set_context,
+)
 from modules.groq_rotator import init_rotator, get_rotator, AllKeysExhausted
 
 
@@ -128,177 +133,273 @@ logger = logging.getLogger("KaziAI")
 
 class CommandExecutor:
     def __init__(self, config: Dict):
-        self.ai = AIBrain(config)
-        self.email = EmailHandler(config)
-        self.files = FileHandler(config)
-        self.system = SystemHandler(config)
+        self.config    = config
+        self.ai        = AIBrain(config)
+        self.email     = EmailHandler(config)
+        self.files     = FileHandler(config)
+        self.system    = SystemHandler(config)
+        self.messenger = MessengerHandler(config)
+        # Browser handler — lazy init (Playwright نصب باشه)
+        try:
+            init_browser_handler(ai=self.ai)
+        except Exception as e:
+            logger.warning(f"⚠️ Browser handler not initialized: {e}")
 
-    
+    async def execute_parsed(self, cmd: Dict) -> Dict:
+        """execute یه command که قبلاً parse شده (برای multi-step)"""
+        # cmd رو به شکلی که execute() انتظار داره rebuild کن
+        mock_input = f"__parsed__ {json.dumps(cmd, ensure_ascii=False)}"
+        return await self._run(cmd)
+
     async def execute(self, user_input: str) -> Dict:
-            logger.info(f"🎙️  Input: {user_input}")
+        logger.info(f"🎙️  Input: {user_input}")
+        cmd = await asyncio.get_event_loop().run_in_executor(
+            None, self.ai.parse_command, user_input
+        )
+        return await self._run(cmd)
 
-            # 1. Parse with AI
-            cmd = await asyncio.get_event_loop().run_in_executor(
-                None, self.ai.parse_command, user_input
-            )
+    async def _run(self, cmd: Dict) -> Dict:
+        """اجرای یه command dict parse شده"""
+        intent   = cmd.get("intent",   "conversation")
+        action   = cmd.get("action",   "chat")
+        params   = cmd.get("params",   {})
+        lang     = cmd.get("lang",     "fa")
+        ai_reply = cmd.get("reply",    "")
 
-            intent = cmd.get("intent", "conversation")
-            action = cmd.get("action", "chat")
-            params = cmd.get("params", {})
-            lang = cmd.get("lang", "fa")
-            ai_reply = cmd.get("reply", "")
+        data      = None
+        data_type = "text"
 
-            data = None
-            data_type = "text"
-
-            try:
-                # ── EMAIL ────────────────────────────────────────────────
-                if intent == "email":
-                    if action == "get_unread":
-                        data = self.email.get_unread(
-                            params.get("account"), params.get("limit", 10)
-                        )
-                        data_type = "email_list"
-
-                    elif action == "send":
-                        data = self.email.send_email(
-                            params.get("to", ""),
-                            params.get("subject", ""),
-                            params.get("body", ""),
-                            params.get("account"),
-                        )
-
-                    elif action == "search":
-                        data = self.email.search_emails(
-                            params.get("query", ""),
-                            params.get("account"),
-                            params.get("limit", 10),
-                        )
-                        data_type = "email_list"
-
-                    elif action == "delete":
-                        data = self.email.delete_email(
-                            params.get("email_id", ""),
-                            params.get("account", "Gmail"),
-                        )
-
-                    elif action == "list_accounts":
-                        data = self.email.list_accounts()
-
-                # ── FILE ─────────────────────────────────────────────────
-                elif intent == "file":
-                    if action == "list_dir":
-                        data = self.files.list_directory(params.get("path", "C:\\Users"))
-                        data_type = "file_list"
-
-                    elif action == "read_file":
-                        data = self.files.read_file(params.get("path", ""))
-                        data_type = "file_content"
-
-                    elif action == "delete":
-                        data = self.files.delete_item(params.get("path", ""))
-
-                    elif action == "copy":
-                        data = self.files.copy_item(
-                            params.get("source", ""), params.get("destination", "")
-                        )
-
-                    elif action == "move":
-                        data = self.files.move_item(
-                            params.get("source", ""), params.get("destination", "")
-                        )
-
-                    elif action == "create_folder":
-                        data = self.files.create_folder(params.get("path", ""))
-
-                    elif action == "search":
-                        data = self.files.search_files(
-                            params.get("directory", "C:\\Users"),
-                            params.get("pattern", ""),
-                            params.get("limit", 20),
-                        )
-                        data_type = "file_search"
-
-                    elif action == "write_file":
-                        data = self.files.write_file(
-                            params.get("path", ""), params.get("content", "")
-                        )
-
-                # ── SYSTEM ───────────────────────────────────────────────
-                elif intent == "system":
-                    if action == "info":
-                        data = self.system.get_info()
-                        data_type = "system_info"
-
-                    elif action == "processes":
-                        data = self.system.get_processes(params.get("limit", 15))
-                        data_type = "process_list"
-
-                    elif action == "open_app":
-                        data = self.system.open_app(params.get("app", ""))
-
-                    elif action == "close_app":
-                        data = self.system.close_app(params.get("app", ""))
-
-                    elif action == "screenshot":
-                        data = self.system.take_screenshot()
-                        data_type = "screenshot"
-
-                    elif action == "run_cmd":
-                        data = self.system.run_command(params.get("command", ""))
-
-                    elif action in ("shutdown", "restart"):
-                        data = self.system.shutdown(restart=(action == "restart"))
-
-                    elif action == "volume":
-                        data = self.system.set_volume(params.get("level", 50))
-
-                    elif action == "open_url":
-                        data = self.system.open_url(params.get("url", ""))
-
-                    elif action == "lock":
-                        data = self.system.lock_screen()
-
-                # ── CONVERSATION ─────────────────────────────────────────
+        try:
+            # ── BROWSER ──────────────────────────────────────────────
+            if intent == "browser":
+                handler = get_browser_handler() or init_browser_handler(ai=self.ai)
+                if action == "navigate":
+                    data = await handler.navigate(params.get("url", ""))
+                elif action == "search":
+                    data = await handler.search(params.get("query", ""))
+                elif action == "click":
+                    data = await handler.click_element(params.get("text", ""))
+                elif action == "add_to_cart":
+                    data = await handler.add_to_cart()
+                elif action == "read":
+                    data = await handler.read_page_content()
+                elif action in ("scroll_down", "scroll"):
+                    data = await handler.scroll("down")
+                elif action == "scroll_up":
+                    data = await handler.scroll("up")
+                elif action == "filter":
+                    data = await handler.filter_results(params.get("filter", ""))
+                elif action == "back":
+                    data = await handler.go_back()
+                elif action == "fill":
+                    data = await handler.fill_field(
+                        params.get("selector", ""), params.get("value", "")
+                    )
                 else:
-                    data = None
+                    data = await handler.execute_on_current_page(
+                        params.get("query", action), self.ai
+                    )
+                if data:
+                    return {**data,
+                            "intent": "browser", "action": action,
+                            "lang": lang, "timestamp": datetime.now().isoformat()}
 
-            except Exception as e:
-                logger.error(f"❌ Execution error: {e}", exc_info=True)
-                data = {"success": False, "error": str(e)}
+            # ── MESSENGER ─────────────────────────────────────────────
+            elif intent == "messenger":
+                app     = params.get("app", "whatsapp").lower()
+                phone   = params.get("phone", "")
+                contact = params.get("contact", "")
+                message = params.get("message", "")
+                fpath   = params.get("file_path", "")
 
-            # 2. Generate natural response if we have rich data
-            final_response = ai_reply
-            if data and data_type != "screenshot" and data_type != "text":
-                context_labels = {
-                    "email_list": "Email list results",
-                    "file_list": "Directory listing results",
-                    "file_content": "File content",
-                    "system_info": "System information",
-                    "process_list": "Running processes",
-                    "file_search": "File search results",
-                }
-                context = context_labels.get(data_type, "Operation result")
+                # بررسی اطلاعات ناقص
+                if not phone and not contact:
+                    return self._asking(
+                        "phone", f"messenger_{action}", params, lang,
+                        "شماره یا اسم مخاطب رو بگو:"
+                    )
 
-                if len(json.dumps(data, ensure_ascii=False)) < 4000:
-                    try:
-                        final_response = await asyncio.get_event_loop().run_in_executor(
-                            None,
-                            lambda: self.ai.generate_response(context, data, lang),
-                        )
-                    except Exception as e:
-                        logger.warning(f"⚠️ Response generation failed: {e}")
+                if action == "send_message" and not message:
+                    return self._asking(
+                        "message", f"messenger_{action}", params, lang,
+                        "متن پیامت رو بنویس:"
+                    )
 
-            return {
-                "success": data.get("success", True) if isinstance(data, dict) else True,
-                "intent": intent,
-                "action": action,
-                "data": data,
-                "data_type": data_type,
-                "response": final_response or ("عملیات انجام شد" if lang == "fa" else "Done"),
-                "lang": lang,
-                "timestamp": datetime.now().isoformat(),
+                if action == "send_file" and not fpath:
+                    return self._asking(
+                        "file_path", f"messenger_{action}", params, lang,
+                        "مسیر فایل یا اسمش رو بگو:"
+                    )
+
+                # اگه file_path == "screenshot" → اسکرین‌شات بگیر
+                if fpath == "screenshot":
+                    ss = self.system.take_screenshot()
+                    if ss.get("success"):
+                        import base64, tempfile, os as _os
+                        tmp = _os.path.join(tempfile.gettempdir(), "kazi_screenshot.jpg")
+                        with open(tmp, "wb") as f:
+                            f.write(base64.b64decode(ss["screenshot_b64"]))
+                        fpath = tmp
+                    else:
+                        return {**ss, "intent": intent, "action": action,
+                                "lang": lang, "timestamp": datetime.now().isoformat()}
+
+                if app == "whatsapp":
+                    if action == "send_message":
+                        data = self.messenger.send_whatsapp_message(phone, message, contact)
+                    else:
+                        data = self.messenger.send_whatsapp_file(phone, fpath, contact)
+                elif app == "telegram":
+                    if action == "send_message":
+                        data = self.messenger.send_telegram_message(contact, phone, message)
+                    else:
+                        data = self.messenger.send_telegram_file(contact, phone, fpath)
+                else:
+                    data = {"success": False, "error": f"اپ '{app}' پشتیبانی نمیشه"}
+
+            # ── EMAIL ────────────────────────────────────────────────
+            elif intent == "email":
+                if action == "send":
+                    if not params.get("to"):
+                        return self._asking("to", "email_send", params, lang,
+                                            "آدرس ایمیل گیرنده رو بگو:")
+                    if not params.get("body"):
+                        return self._asking("body", "email_send", params, lang,
+                                            "متن ایمیل رو بنویس:")
+
+                if action == "get_unread":
+                    data = self.email.get_unread(
+                        params.get("account"), params.get("limit", 10))
+                    data_type = "email_list"
+                elif action == "send":
+                    data = self.email.send_email(
+                        params.get("to", ""), params.get("subject", ""),
+                        params.get("body", ""), params.get("account"))
+                elif action == "search":
+                    data = self.email.search_emails(
+                        params.get("query", ""), params.get("account"),
+                        params.get("limit", 10))
+                    data_type = "email_list"
+                elif action == "delete":
+                    data = self.email.delete_email(
+                        params.get("email_id", ""), params.get("account", "Gmail"))
+                elif action == "list_accounts":
+                    data = self.email.list_accounts()
+
+            # ── FILE ─────────────────────────────────────────────────
+            elif intent == "file":
+                if action == "list_dir":
+                    data = self.files.list_directory(params.get("path", "C:\\Users"))
+                    data_type = "file_list"
+                elif action == "read_file":
+                    data = self.files.read_file(params.get("path", ""))
+                    data_type = "file_content"
+                elif action == "open_folder":
+                    data = self.system.open_folder(params.get("path", ""))
+                elif action == "delete":
+                    data = self.files.delete_item(params.get("path", ""))
+                elif action == "copy":
+                    data = self.files.copy_item(
+                        params.get("source", ""), params.get("destination", ""))
+                elif action == "move":
+                    data = self.files.move_item(
+                        params.get("source", ""), params.get("destination", ""))
+                elif action == "create_folder":
+                    data = self.files.create_folder(params.get("path", ""))
+                elif action == "search":
+                    data = self.files.search_files(
+                        params.get("directory", "C:\\Users"),
+                        params.get("pattern", ""), params.get("limit", 20))
+                    data_type = "file_search"
+                elif action == "write_file":
+                    data = self.files.write_file(
+                        params.get("path", ""), params.get("content", ""))
+
+            # ── SYSTEM ───────────────────────────────────────────────
+            elif intent == "system":
+                if action == "info":
+                    data = self.system.get_info()
+                    data_type = "system_info"
+                elif action == "processes":
+                    data = self.system.get_processes(params.get("limit", 15))
+                    data_type = "process_list"
+                elif action == "open_app":
+                    data = self.system.open_app(params.get("app", ""))
+                elif action == "close_app":
+                    data = self.system.close_app(params.get("app", ""))
+                elif action == "screenshot":
+                    data = self.system.take_screenshot()
+                    data_type = "screenshot"
+                elif action == "run_cmd":
+                    data = self.system.run_command(params.get("command", ""))
+                elif action in ("shutdown", "restart"):
+                    data = self.system.shutdown(restart=(action == "restart"))
+                elif action == "volume":
+                    data = self.system.set_volume(params.get("level", 50))
+                elif action == "open_url":
+                    data = self.system.open_url(params.get("url", ""))
+                elif action == "lock":
+                    data = self.system.lock_screen()
+
+            # ── CONVERSATION ─────────────────────────────────────────
+            else:
+                data = None
+
+        except Exception as e:
+            logger.error(f"❌ Execution error: {e}", exc_info=True)
+            data = {"success": False, "error": str(e)}
+
+        # پاسخ طبیعی از AI
+        final_response = ai_reply
+        rich_types = {"email_list", "file_list", "file_content",
+                      "system_info", "process_list", "file_search"}
+        if data and data_type in rich_types:
+            labels = {
+                "email_list":    "Email list results",
+                "file_list":     "Directory listing results",
+                "file_content":  "File content",
+                "system_info":   "System information",
+                "process_list":  "Running processes",
+                "file_search":   "File search results",
             }
+            ctx_label = labels.get(data_type, "Operation result")
+            if len(json.dumps(data, ensure_ascii=False)) < 4000:
+                try:
+                    final_response = await asyncio.get_event_loop().run_in_executor(
+                        None, lambda: self.ai.generate_response(ctx_label, data, lang)
+                    )
+                except Exception as e:
+                    logger.warning(f"⚠️ Response gen failed: {e}")
+
+        return {
+            "success":   data.get("success", True) if isinstance(data, dict) else True,
+            "intent":    intent,
+            "action":    action,
+            "params":    params,
+            "data":      data,
+            "data_type": data_type,
+            "response":  final_response or ("عملیات انجام شد" if lang == "fa" else "Done"),
+            "lang":      lang,
+            "timestamp": datetime.now().isoformat(),
+        }
+
+    @staticmethod
+    def _asking(missing: str, pending_action: str, params: Dict,
+                lang: str, question: str) -> Dict:
+        """برمیگردونه یه result که نشون میده اطلاعات کمه"""
+        return {
+            "success":        True,
+            "intent":         pending_action.split("_")[0],
+            "action":         "asking",
+            "pending_action": pending_action,
+            "pending_params": params,
+            "pending_missing": missing,
+            "data":           None,
+            "data_type":      "text",
+            "response":       question,
+            "lang":           lang,
+            "timestamp":      datetime.now().isoformat(),
+        }
 
 
     # ════════════════════════════════════════════════════════════════════
@@ -445,6 +546,15 @@ async def ws_endpoint(websocket: WebSocket):
 
                 # دستور عادی → به AI بده
                 result = await executor.execute(text)
+
+                # اگه result نیاز به اطلاعات بیشتر داره → pending state ست کن
+                if result.get("action") == "asking":
+                    ctx = get_context(cid)
+                    ctx.pending_action  = result.get("pending_action", "")
+                    ctx.pending_params  = result.get("pending_params", {})
+                    ctx.pending_missing = result.get("pending_missing", "")
+                    set_context(cid, ctx)
+
                 set_context_from_result(cid, result, text)
 
                 await websocket.send_json({

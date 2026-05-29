@@ -546,10 +546,43 @@ class SystemHandler:
     def set_volume(self, level: int) -> Dict:
         level = max(0, min(100, level))
         try:
-            subprocess.run(
-                f'powershell -c "[audio]::{level}"',
-                shell=True, capture_output=True, timeout=5
+            # روش ۱: pycaw (بهترین روش)
+            try:
+                from ctypes import cast, POINTER
+                from comtypes import CLSCTX_ALL
+                from pycaw.pycaw import AudioUtilities, IAudioEndpointVolume
+                devices   = AudioUtilities.GetSpeakers()
+                interface = devices.Activate(IAudioEndpointVolume._iid_, CLSCTX_ALL, None)
+                volume    = cast(interface, POINTER(IAudioEndpointVolume))
+                volume.SetMasterVolumeLevelScalar(level / 100.0, None)
+                return {"success": True, "message": f"✅ ولوم {level}% تنظیم شد"}
+            except ImportError:
+                pass
+
+            # روش ۲: PowerShell با WScript
+            ps = (
+                f"$wsh = New-Object -ComObject WScript.Shell; "
+                f"$vol = [Math]::Round({level} / 100 * 65535); "
+                f"(New-Object -ComObject WScript.Shell).SendKeys([char]174 * 50); "  # مute off
+                f"Add-Type -AssemblyName System.Windows.Forms; "
+                f"[System.Windows.Forms.SendKeys]::SendWait('')"
             )
-            return {"success": True, "message": f"✅ ولوم {level}% تنظیم شد"}
+            # روش ساده‌تر با nircmd اگه داشتیم
+            for nircmd in ["nircmd.exe", r"C:\Windows\nircmd.exe",
+                            os.path.join(os.path.expanduser("~"), "nircmd.exe")]:
+                if os.path.exists(nircmd):
+                    scalar = int(level * 655.35)
+                    subprocess.run([nircmd, "setsysvolume", str(scalar)], timeout=5)
+                    return {"success": True, "message": f"✅ ولوم {level}% تنظیم شد"}
+
+            # روش آخر: PowerShell Audio
+            subprocess.run([
+                "powershell", "-c",
+                f"$obj = New-Object -ComObject WScript.Shell; "
+                f"1..50 | ForEach-Object {{$obj.SendKeys([char]174)}}; "  # volume down to 0
+                f"$steps = [Math]::Round({level} / 2); "
+                f"1..$steps | ForEach-Object {{$obj.SendKeys([char]175)}}"  # volume up
+            ], capture_output=True, timeout=10)
+            return {"success": True, "message": f"✅ ولوم ~{level}% تنظیم شد"}
         except Exception as e:
             return {"success": False, "error": str(e)}
